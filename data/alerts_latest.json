@@ -1,24 +1,14 @@
 {
-  "generated_at": "2026-12-04T14:29:19.983569",
+  "generated_at": "2026-12-05T15:19:38.562234",
   "forecast_days": 7,
-  "total_alerts": 280,
-  "dangerous": 98,
+  "total_alerts": 279,
+  "dangerous": 101,
   "model": "cold_start",
   "alerts": [
     {
-      "city": "Mokolo",
-      "date": "2026-12-10",
-      "pm25": 104.30000305175781,
-      "level": "Extreme",
-      "region": "Extreme-Nord",
-      "latitude": 10.7333,
-      "longitude": 13.8,
-      "message": "URGENCE: Confinement. Masque FFP2. Consultez un medecin si symptomes."
-    },
-    {
       "city": "Maroua",
-      "date": "2026-12-10",
-      "pm25": 97.80000305175781,
+      "date": "2026-12-11",
+      "pm25": 107.69999694824219,
       "level": "Extreme",
       "region": "Extreme-Nord",
       "latitude": 10.5833,
@@ -26,9 +16,29 @@
       "message": "URGENCE: Confinement. Masque FFP2. Consultez un medecin si symptomes."
     },
     {
-      "city": "Kousseri",
+      "city": "Mokolo",
+      "date": "2026-12-11",
+      "pm25": 107.5,
+      "level": "Extreme",
+      "region": "Extreme-Nord",
+      "latitude": 10.7333,
+      "longitude": 13.8,
+      "message": "URGENCE: Confinement. Masque FFP2. Consultez un medecin si symptomes."
+    },
+    {
+      "city": "Mokolo",
       "date": "2026-12-10",
-      "pm25": 96.19999694824219,
+      "pm25": 107.30000305175781,
+      "level": "Extreme",
+      "region": "Extreme-Nord",
+      "latitude": 10.7333,
+      "longitude": 13.8,
+      "message": "URGENCE: Confinement. Masque FFP2. Consultez un medecin si symptomes."
+    },
+    {
+      "city": "Kousseri",
+      "date": "2026-12-11",
+      "pm25": 98.5999984741211,
       "level": "Extreme",
       "region": "Extreme-Nord",
       "latitude": 12.0667,
@@ -38,17 +48,7 @@
     {
       "city": "Mokolo",
       "date": "2026-12-09",
-      "pm25": 95.5,
-      "level": "Extreme",
-      "region": "Extreme-Nord",
-      "latitude": 10.7333,
-      "longitude": 13.8,
-      "message": "URGENCE: Confinement. Masque FFP2. Consultez un medecin si symptomes."
-    },
-    {
-      "city": "Mokolo",
-      "date": "2026-12-07",
-      "pm25": 93.9000015258789,
+      "pm25": 97.69999694824219,
       "level": "Extreme",
       "region": "Extreme-Nord",
       "latitude": 10.7333,
@@ -57,48 +57,8 @@
     },
     {
       "city": "Yagoua",
-      "date": "2026-12-04",
-      "pm25": 92.5999984741211,
-      "level": "Extreme",
-      "region": "Extreme-Nord",
-      "latitude": 10.3333,
-      "longitude": 15.2333,
-      "message": "URGENCE: Confinement. Masque FFP2. Consultez un medecin si symptomes."
-    },
-    {
-      "city": "Poli",
-      "date": "2026-12-04",
-      "pm25": 92.30000305175781,
-      "level": "Extreme",
-      "region": "Nord",
-      "latitude": 8.4667,
-      "longitude": 13.24,
-      "message": "URGENCE: Confinement. Masque FFP2. Consultez un medecin si symptomes."
-    },
-    {
-      "city": "Mokolo",
-      "date": "2026-12-08",
-      "pm25": 90.4000015258789,
-      "level": "Extreme",
-      "region": "Extreme-Nord",
-      "latitude": 10.7333,
-      "longitude": 13.8,
-      "message": "URGENCE: Confinement. Masque FFP2. Consultez un medecin si symptomes."
-    },
-    {
-      "city": "Mokolo",
-      "date": "2026-12-04",
-      "pm25": 90.30000305175781,
-      "level": "Extreme",
-      "region": "Extreme-Nord",
-      "latitude": 10.7333,
-      "longitude": 13.8,
-      "message": "URGENCE: Confinement. Masque FFP2. Consultez un medecin si symptomes."
-    },
-    {
-      "city": "Yagoua",
-      "date": "2026-12-10",
-      "pm25": 88.9000015258789,
+      "date": "2026-12-11",
+      "pm25": 94.19999694824219,
       "level": "Extreme",
       "region": "Extreme-Nord",
       "latitude": 10.3333,
@@ -107,8 +67,8 @@
     },
     {
       "city": "Maroua",
-      "date": "2026-12-04",
-      "pm25": 86.69999694824219,
+      "date": "2026-12-10",
+      "pm25": 92.9000015258789,
       "level": "Extreme",
       "region": "Extreme-Nord",
       "latitude": 10.5833,
@@ -116,19 +76,59 @@
       "message": "URGENCE: Confinement. Masque FFP2. Consultez un medecin si symptomes."
     },
     {
+      "city": "Guider",
+      "date": "2026-12-11",
+      "pm25": 91.9000015258789,
+      "level": "Extreme",
+      "region": "Nord",
+      "latitude": 9.93,
+      "longitude": 13.94,
+      "message": "URGENCE: Confinement. Masque FFP2. Consultez un medecin si symptomes."
+    },
+    {
       "city": "Garoua",
-      "date": "2026-12-09",
-      "pm25": 86.19999694824219,
+      "date": "2026-12-05",
+      "pm25": 91.80000305175781,
       "level": "Extreme",
       "region": "Nord",
       "latitude": 9.2992,
       "longitude": 13.3954,
+      "message": "URGENCE: Confinement. Masque FFP2. Consultez un medecin si symptomes."
+    },
+    {
+      "city": "Mokolo",
+      "date": "2026-12-07",
+      "pm25": 91.69999694824219,
+      "level": "Extreme",
+      "region": "Extreme-Nord",
+      "latitude": 10.7333,
+      "longitude": 13.8,
       "message": "URGENCE: Confinement. Masque FFP2. Consultez un medecin si symptomes."
     },
     {
       "city": "Mokolo",
       "date": "2026-12-06",
-      "pm25": 85.80000305175781,
+      "pm25": 89.80000305175781,
+      "level": "Extreme",
+      "region": "Extreme-Nord",
+      "latitude": 10.7333,
+      "longitude": 13.8,
+      "message": "URGENCE: Confinement. Masque FFP2. Consultez un medecin si symptomes."
+    },
+    {
+      "city": "Mokolo",
+      "date": "2026-12-08",
+      "pm25": 87.0,
+      "level": "Extreme",
+      "region": "Extreme-Nord",
+      "latitude": 10.7333,
+      "longitude": 13.8,
+      "message": "URGENCE: Confinement. Masque FFP2. Consultez un medecin si symptomes."
+    },
+    {
+      "city": "Mokolo",
+      "date": "2026-12-05",
+      "pm25": 85.4000015258789,
       "level": "Extreme",
       "region": "Extreme-Nord",
       "latitude": 10.7333,
@@ -137,8 +137,8 @@
     },
     {
       "city": "Garoua",
-      "date": "2026-12-04",
-      "pm25": 84.0999984741211,
+      "date": "2026-12-09",
+      "pm25": 85.0999984741211,
       "level": "Extreme",
       "region": "Nord",
       "latitude": 9.2992,
@@ -146,39 +146,19 @@
       "message": "URGENCE: Confinement. Masque FFP2. Consultez un medecin si symptomes."
     },
     {
-      "city": "Guider",
-      "date": "2026-12-04",
+      "city": "Kousseri",
+      "date": "2026-12-10",
       "pm25": 83.5,
       "level": "Extreme",
-      "region": "Nord",
-      "latitude": 9.93,
-      "longitude": 13.94,
-      "message": "URGENCE: Confinement. Masque FFP2. Consultez un medecin si symptomes."
-    },
-    {
-      "city": "Mokolo",
-      "date": "2026-12-05",
-      "pm25": 83.4000015258789,
-      "level": "Extreme",
       "region": "Extreme-Nord",
-      "latitude": 10.7333,
-      "longitude": 13.8,
-      "message": "URGENCE: Confinement. Masque FFP2. Consultez un medecin si symptomes."
-    },
-    {
-      "city": "Guider",
-      "date": "2026-12-10",
-      "pm25": 83.30000305175781,
-      "level": "Extreme",
-      "region": "Nord",
-      "latitude": 9.93,
-      "longitude": 13.94,
+      "latitude": 12.0667,
+      "longitude": 15.0167,
       "message": "URGENCE: Confinement. Masque FFP2. Consultez un medecin si symptomes."
     },
     {
       "city": "Maroua",
       "date": "2026-12-09",
-      "pm25": 83.19999694824219,
+      "pm25": 82.9000015258789,
       "level": "Extreme",
       "region": "Extreme-Nord",
       "latitude": 10.5833,
@@ -186,19 +166,69 @@
       "message": "URGENCE: Confinement. Masque FFP2. Consultez un medecin si symptomes."
     },
     {
-      "city": "Maroua",
-      "date": "2026-12-07",
+      "city": "Yagoua",
+      "date": "2026-12-10",
       "pm25": 82.5999984741211,
       "level": "Extreme",
       "region": "Extreme-Nord",
+      "latitude": 10.3333,
+      "longitude": 15.2333,
+      "message": "URGENCE: Confinement. Masque FFP2. Consultez un medecin si symptomes."
+    },
+    {
+      "city": "Maroua",
+      "date": "2026-12-05",
+      "pm25": 81.5,
+      "level": "Extreme",
+      "region": "Extreme-Nord",
       "latitude": 10.5833,
       "longitude": 14.3167,
+      "message": "URGENCE: Confinement. Masque FFP2. Consultez un medecin si symptomes."
+    },
+    {
+      "city": "Maroua",
+      "date": "2026-12-07",
+      "pm25": 80.9000015258789,
+      "level": "Extreme",
+      "region": "Extreme-Nord",
+      "latitude": 10.5833,
+      "longitude": 14.3167,
+      "message": "URGENCE: Confinement. Masque FFP2. Consultez un medecin si symptomes."
+    },
+    {
+      "city": "Guider",
+      "date": "2026-12-05",
+      "pm25": 80.5999984741211,
+      "level": "Extreme",
+      "region": "Nord",
+      "latitude": 9.93,
+      "longitude": 13.94,
+      "message": "URGENCE: Confinement. Masque FFP2. Consultez un medecin si symptomes."
+    },
+    {
+      "city": "Yagoua",
+      "date": "2026-12-05",
+      "pm25": 80.0999984741211,
+      "level": "Extreme",
+      "region": "Extreme-Nord",
+      "latitude": 10.3333,
+      "longitude": 15.2333,
+      "message": "URGENCE: Confinement. Masque FFP2. Consultez un medecin si symptomes."
+    },
+    {
+      "city": "Guider",
+      "date": "2026-12-10",
+      "pm25": 79.9000015258789,
+      "level": "Extreme",
+      "region": "Nord",
+      "latitude": 9.93,
+      "longitude": 13.94,
       "message": "URGENCE: Confinement. Masque FFP2. Consultez un medecin si symptomes."
     },
     {
       "city": "Yagoua",
       "date": "2026-12-07",
-      "pm25": 80.5,
+      "pm25": 79.9000015258789,
       "level": "Extreme",
       "region": "Extreme-Nord",
       "latitude": 10.3333,
@@ -206,39 +236,29 @@
       "message": "URGENCE: Confinement. Masque FFP2. Consultez un medecin si symptomes."
     },
     {
-      "city": "Kousseri",
-      "date": "2026-12-04",
-      "pm25": 80.4000015258789,
+      "city": "Yagoua",
+      "date": "2026-12-08",
+      "pm25": 79.9000015258789,
       "level": "Extreme",
       "region": "Extreme-Nord",
-      "latitude": 12.0667,
-      "longitude": 15.0167,
+      "latitude": 10.3333,
+      "longitude": 15.2333,
       "message": "URGENCE: Confinement. Masque FFP2. Consultez un medecin si symptomes."
     },
     {
       "city": "Garoua",
-      "date": "2026-12-06",
-      "pm25": 80.0999984741211,
-      "level": "Extreme",
-      "region": "Nord",
-      "latitude": 9.2992,
-      "longitude": 13.3954,
-      "message": "URGENCE: Confinement. Masque FFP2. Consultez un medecin si symptomes."
-    },
-    {
-      "city": "Yagoua",
-      "date": "2026-12-06",
+      "date": "2026-12-08",
       "pm25": 79.69999694824219,
       "level": "Extreme",
-      "region": "Extreme-Nord",
-      "latitude": 10.3333,
-      "longitude": 15.2333,
+      "region": "Nord",
+      "latitude": 9.2992,
+      "longitude": 13.3954,
       "message": "URGENCE: Confinement. Masque FFP2. Consultez un medecin si symptomes."
     },
     {
       "city": "Garoua",
-      "date": "2026-12-08",
-      "pm25": 79.4000015258789,
+      "date": "2026-12-07",
+      "pm25": 79.5999984741211,
       "level": "Extreme",
       "region": "Nord",
       "latitude": 9.2992,
@@ -246,53 +266,23 @@
       "message": "URGENCE: Confinement. Masque FFP2. Consultez un medecin si symptomes."
     },
     {
-      "city": "Yagoua",
-      "date": "2026-12-08",
-      "pm25": 79.30000305175781,
-      "level": "Extreme",
-      "region": "Extreme-Nord",
-      "latitude": 10.3333,
-      "longitude": 15.2333,
-      "message": "URGENCE: Confinement. Masque FFP2. Consultez un medecin si symptomes."
-    },
-    {
-      "city": "Touboro",
-      "date": "2026-12-10",
-      "pm25": 79.0,
-      "level": "Extreme",
-      "region": "Nord",
-      "latitude": 7.7667,
-      "longitude": 15.3667,
-      "message": "URGENCE: Confinement. Masque FFP2. Consultez un medecin si symptomes."
-    },
-    {
-      "city": "Yagoua",
-      "date": "2026-12-05",
-      "pm25": 79.0,
-      "level": "Extreme",
-      "region": "Extreme-Nord",
-      "latitude": 10.3333,
-      "longitude": 15.2333,
-      "message": "URGENCE: Confinement. Masque FFP2. Consultez un medecin si symptomes."
-    },
-    {
       "city": "Maroua",
-      "date": "2026-12-08",
-      "pm25": 78.9000015258789,
-      "level": "Extreme",
-      "region": "Extreme-Nord",
-      "latitude": 10.5833,
-      "longitude": 14.3167,
-      "message": "URGENCE: Confinement. Masque FFP2. Consultez un medecin si symptomes."
-    },
-    {
-      "city": "Maroua",
-      "date": "2026-12-05",
+      "date": "2026-12-06",
       "pm25": 78.30000305175781,
       "level": "Extreme",
       "region": "Extreme-Nord",
       "latitude": 10.5833,
       "longitude": 14.3167,
+      "message": "URGENCE: Confinement. Masque FFP2. Consultez un medecin si symptomes."
+    },
+    {
+      "city": "Yagoua",
+      "date": "2026-12-06",
+      "pm25": 78.0999984741211,
+      "level": "Extreme",
+      "region": "Extreme-Nord",
+      "latitude": 10.3333,
+      "longitude": 15.2333,
       "message": "URGENCE: Confinement. Masque FFP2. Consultez un medecin si symptomes."
     },
     {
@@ -306,29 +296,29 @@
       "message": "URGENCE: Confinement. Masque FFP2. Consultez un medecin si symptomes."
     },
     {
-      "city": "Maroua",
-      "date": "2026-12-06",
-      "pm25": 77.30000305175781,
+      "city": "Bamenda",
+      "date": "2026-12-11",
+      "pm25": 77.69999694824219,
       "level": "Extreme",
-      "region": "Extreme-Nord",
-      "latitude": 10.5833,
-      "longitude": 14.3167,
+      "region": "Nord-Ouest",
+      "latitude": 5.9627,
+      "longitude": 10.1479,
       "message": "URGENCE: Confinement. Masque FFP2. Consultez un medecin si symptomes."
     },
     {
-      "city": "Guider",
-      "date": "2026-12-09",
-      "pm25": 76.80000305175781,
+      "city": "Mbengwi",
+      "date": "2026-12-11",
+      "pm25": 77.69999694824219,
       "level": "Extreme",
-      "region": "Nord",
-      "latitude": 9.93,
-      "longitude": 13.94,
+      "region": "Nord-Ouest",
+      "latitude": 5.9833,
+      "longitude": 10.0167,
       "message": "URGENCE: Confinement. Masque FFP2. Consultez un medecin si symptomes."
     },
     {
       "city": "Guider",
       "date": "2026-12-07",
-      "pm25": 76.30000305175781,
+      "pm25": 77.5999984741211,
       "level": "Extreme",
       "region": "Nord",
       "latitude": 9.93,
@@ -337,8 +327,48 @@
     },
     {
       "city": "Kousseri",
+      "date": "2026-12-06",
+      "pm25": 77.4000015258789,
+      "level": "Extreme",
+      "region": "Extreme-Nord",
+      "latitude": 12.0667,
+      "longitude": 15.0167,
+      "message": "URGENCE: Confinement. Masque FFP2. Consultez un medecin si symptomes."
+    },
+    {
+      "city": "Guider",
+      "date": "2026-12-09",
+      "pm25": 77.0,
+      "level": "Extreme",
+      "region": "Nord",
+      "latitude": 9.93,
+      "longitude": 13.94,
+      "message": "URGENCE: Confinement. Masque FFP2. Consultez un medecin si symptomes."
+    },
+    {
+      "city": "Kousseri",
+      "date": "2026-12-09",
+      "pm25": 76.69999694824219,
+      "level": "Extreme",
+      "region": "Extreme-Nord",
+      "latitude": 12.0667,
+      "longitude": 15.0167,
+      "message": "URGENCE: Confinement. Masque FFP2. Consultez un medecin si symptomes."
+    },
+    {
+      "city": "Kousseri",
       "date": "2026-12-07",
-      "pm25": 76.0,
+      "pm25": 76.19999694824219,
+      "level": "Extreme",
+      "region": "Extreme-Nord",
+      "latitude": 12.0667,
+      "longitude": 15.0167,
+      "message": "URGENCE: Confinement. Masque FFP2. Consultez un medecin si symptomes."
+    },
+    {
+      "city": "Kousseri",
+      "date": "2026-12-05",
+      "pm25": 75.5999984741211,
       "level": "Extreme",
       "region": "Extreme-Nord",
       "latitude": 12.0667,
@@ -348,16 +378,6 @@
     {
       "city": "Guider",
       "date": "2026-12-08",
-      "pm25": 75.69999694824219,
-      "level": "Extreme",
-      "region": "Nord",
-      "latitude": 9.93,
-      "longitude": 13.94,
-      "message": "URGENCE: Confinement. Masque FFP2. Consultez un medecin si symptomes."
-    },
-    {
-      "city": "Guider",
-      "date": "2026-12-06",
       "pm25": 75.19999694824219,
       "level": "Extreme",
       "region": "Nord",
@@ -368,7 +388,7 @@
     {
       "city": "Kousseri",
       "date": "2026-12-08",
-      "pm25": 75.0,
+      "pm25": 75.0999984741211,
       "level": "Extreme",
       "region": "Extreme-Nord",
       "latitude": 12.0667,
@@ -376,29 +396,39 @@
       "message": "URGENCE: Confinement. Masque FFP2. Consultez un medecin si symptomes."
     },
     {
-      "city": "Kousseri",
-      "date": "2026-12-05",
-      "pm25": 74.9000015258789,
+      "city": "Touboro",
+      "date": "2026-12-08",
+      "pm25": 75.0,
+      "level": "Extreme",
+      "region": "Nord",
+      "latitude": 7.7667,
+      "longitude": 15.3667,
+      "message": "URGENCE: Confinement. Masque FFP2. Consultez un medecin si symptomes."
+    },
+    {
+      "city": "Garoua",
+      "date": "2026-12-06",
+      "pm25": 74.80000305175781,
       "level": "Dangereux",
-      "region": "Extreme-Nord",
-      "latitude": 12.0667,
-      "longitude": 15.0167,
+      "region": "Nord",
+      "latitude": 9.2992,
+      "longitude": 13.3954,
       "message": "Restez a l interieur. Fenetres fermees. Evitez tout effort."
     },
     {
-      "city": "Kousseri",
-      "date": "2026-12-09",
-      "pm25": 74.9000015258789,
+      "city": "Maroua",
+      "date": "2026-12-08",
+      "pm25": 74.80000305175781,
       "level": "Dangereux",
       "region": "Extreme-Nord",
-      "latitude": 12.0667,
-      "longitude": 15.0167,
+      "latitude": 10.5833,
+      "longitude": 14.3167,
       "message": "Restez a l interieur. Fenetres fermees. Evitez tout effort."
     },
     {
       "city": "Guider",
-      "date": "2026-12-05",
-      "pm25": 74.19999694824219,
+      "date": "2026-12-06",
+      "pm25": 74.0,
       "level": "Dangereux",
       "region": "Nord",
       "latitude": 9.93,
@@ -406,19 +436,9 @@
       "message": "Restez a l interieur. Fenetres fermees. Evitez tout effort."
     },
     {
-      "city": "Kousseri",
-      "date": "2026-12-06",
-      "pm25": 73.80000305175781,
-      "level": "Dangereux",
-      "region": "Extreme-Nord",
-      "latitude": 12.0667,
-      "longitude": 15.0167,
-      "message": "Restez a l interieur. Fenetres fermees. Evitez tout effort."
-    },
-    {
       "city": "Touboro",
-      "date": "2026-12-07",
-      "pm25": 72.69999694824219,
+      "date": "2026-12-11",
+      "pm25": 73.30000305175781,
       "level": "Dangereux",
       "region": "Nord",
       "latitude": 7.7667,
@@ -427,8 +447,28 @@
     },
     {
       "city": "Bamenda",
-      "date": "2026-12-04",
-      "pm25": 72.19999694824219,
+      "date": "2026-12-10",
+      "pm25": 73.19999694824219,
+      "level": "Dangereux",
+      "region": "Nord-Ouest",
+      "latitude": 5.9627,
+      "longitude": 10.1479,
+      "message": "Restez a l interieur. Fenetres fermees. Evitez tout effort."
+    },
+    {
+      "city": "Touboro",
+      "date": "2026-12-05",
+      "pm25": 73.19999694824219,
+      "level": "Dangereux",
+      "region": "Nord",
+      "latitude": 7.7667,
+      "longitude": 15.3667,
+      "message": "Restez a l interieur. Fenetres fermees. Evitez tout effort."
+    },
+    {
+      "city": "Bamenda",
+      "date": "2026-12-07",
+      "pm25": 72.5,
       "level": "Dangereux",
       "region": "Nord-Ouest",
       "latitude": 5.9627,
@@ -438,7 +478,27 @@
     {
       "city": "Touboro",
       "date": "2026-12-06",
-      "pm25": 72.19999694824219,
+      "pm25": 72.5,
+      "level": "Dangereux",
+      "region": "Nord",
+      "latitude": 7.7667,
+      "longitude": 15.3667,
+      "message": "Restez a l interieur. Fenetres fermees. Evitez tout effort."
+    },
+    {
+      "city": "Touboro",
+      "date": "2026-12-07",
+      "pm25": 72.5,
+      "level": "Dangereux",
+      "region": "Nord",
+      "latitude": 7.7667,
+      "longitude": 15.3667,
+      "message": "Restez a l interieur. Fenetres fermees. Evitez tout effort."
+    },
+    {
+      "city": "Touboro",
+      "date": "2026-12-10",
+      "pm25": 72.0999984741211,
       "level": "Dangereux",
       "region": "Nord",
       "latitude": 7.7667,
@@ -448,17 +508,7 @@
     {
       "city": "Touboro",
       "date": "2026-12-09",
-      "pm25": 72.19999694824219,
-      "level": "Dangereux",
-      "region": "Nord",
-      "latitude": 7.7667,
-      "longitude": 15.3667,
-      "message": "Restez a l interieur. Fenetres fermees. Evitez tout effort."
-    },
-    {
-      "city": "Touboro",
-      "date": "2026-12-08",
-      "pm25": 71.80000305175781,
+      "pm25": 70.9000015258789,
       "level": "Dangereux",
       "region": "Nord",
       "latitude": 7.7667,
@@ -467,58 +517,68 @@
     },
     {
       "city": "Bamenda",
-      "date": "2026-12-07",
-      "pm25": 69.80000305175781,
+      "date": "2026-12-08",
+      "pm25": 69.4000015258789,
       "level": "Dangereux",
       "region": "Nord-Ouest",
       "latitude": 5.9627,
       "longitude": 10.1479,
+      "message": "Restez a l interieur. Fenetres fermees. Evitez tout effort."
+    },
+    {
+      "city": "Mbengwi",
+      "date": "2026-12-05",
+      "pm25": 69.19999694824219,
+      "level": "Dangereux",
+      "region": "Nord-Ouest",
+      "latitude": 5.9833,
+      "longitude": 10.0167,
+      "message": "Restez a l interieur. Fenetres fermees. Evitez tout effort."
+    },
+    {
+      "city": "Bamenda",
+      "date": "2026-12-05",
+      "pm25": 68.80000305175781,
+      "level": "Dangereux",
+      "region": "Nord-Ouest",
+      "latitude": 5.9627,
+      "longitude": 10.1479,
+      "message": "Restez a l interieur. Fenetres fermees. Evitez tout effort."
+    },
+    {
+      "city": "Mbengwi",
+      "date": "2026-12-08",
+      "pm25": 68.30000305175781,
+      "level": "Dangereux",
+      "region": "Nord-Ouest",
+      "latitude": 5.9833,
+      "longitude": 10.0167,
+      "message": "Restez a l interieur. Fenetres fermees. Evitez tout effort."
+    },
+    {
+      "city": "Bamenda",
+      "date": "2026-12-06",
+      "pm25": 67.80000305175781,
+      "level": "Dangereux",
+      "region": "Nord-Ouest",
+      "latitude": 5.9627,
+      "longitude": 10.1479,
+      "message": "Restez a l interieur. Fenetres fermees. Evitez tout effort."
+    },
+    {
+      "city": "Tignere",
+      "date": "2026-12-11",
+      "pm25": 67.69999694824219,
+      "level": "Dangereux",
+      "region": "Adamaoua",
+      "latitude": 7.37,
+      "longitude": 12.65,
       "message": "Restez a l interieur. Fenetres fermees. Evitez tout effort."
     },
     {
       "city": "Tignere",
       "date": "2026-12-10",
-      "pm25": 67.5,
-      "level": "Dangereux",
-      "region": "Adamaoua",
-      "latitude": 7.37,
-      "longitude": 12.65,
-      "message": "Restez a l interieur. Fenetres fermees. Evitez tout effort."
-    },
-    {
-      "city": "Bamenda",
-      "date": "2026-12-05",
       "pm25": 67.30000305175781,
-      "level": "Dangereux",
-      "region": "Nord-Ouest",
-      "latitude": 5.9627,
-      "longitude": 10.1479,
-      "message": "Restez a l interieur. Fenetres fermees. Evitez tout effort."
-    },
-    {
-      "city": "Mbengwi",
-      "date": "2026-12-04",
-      "pm25": 66.5,
-      "level": "Dangereux",
-      "region": "Nord-Ouest",
-      "latitude": 5.9833,
-      "longitude": 10.0167,
-      "message": "Restez a l interieur. Fenetres fermees. Evitez tout effort."
-    },
-    {
-      "city": "Mbengwi",
-      "date": "2026-12-05",
-      "pm25": 66.5,
-      "level": "Dangereux",
-      "region": "Nord-Ouest",
-      "latitude": 5.9833,
-      "longitude": 10.0167,
-      "message": "Restez a l interieur. Fenetres fermees. Evitez tout effort."
-    },
-    {
-      "city": "Tignere",
-      "date": "2026-12-09",
-      "pm25": 66.19999694824219,
       "level": "Dangereux",
       "region": "Adamaoua",
       "latitude": 7.37,
@@ -528,7 +588,7 @@
     {
       "city": "Tignere",
       "date": "2026-12-07",
-      "pm25": 65.0999984741211,
+      "pm25": 67.0999984741211,
       "level": "Dangereux",
       "region": "Adamaoua",
       "latitude": 7.37,
@@ -538,7 +598,7 @@
     {
       "city": "Tignere",
       "date": "2026-12-08",
-      "pm25": 65.0,
+      "pm25": 66.4000015258789,
       "level": "Dangereux",
       "region": "Adamaoua",
       "latitude": 7.37,
@@ -546,19 +606,29 @@
       "message": "Restez a l interieur. Fenetres fermees. Evitez tout effort."
     },
     {
-      "city": "Bamenda",
-      "date": "2026-12-08",
-      "pm25": 64.9000015258789,
+      "city": "Mbengwi",
+      "date": "2026-12-06",
+      "pm25": 65.5999984741211,
       "level": "Dangereux",
       "region": "Nord-Ouest",
-      "latitude": 5.9627,
-      "longitude": 10.1479,
+      "latitude": 5.9833,
+      "longitude": 10.0167,
+      "message": "Restez a l interieur. Fenetres fermees. Evitez tout effort."
+    },
+    {
+      "city": "Mbengwi",
+      "date": "2026-12-10",
+      "pm25": 64.0999984741211,
+      "level": "Dangereux",
+      "region": "Nord-Ouest",
+      "latitude": 5.9833,
+      "longitude": 10.0167,
       "message": "Restez a l interieur. Fenetres fermees. Evitez tout effort."
     },
     {
       "city": "Wum",
-      "date": "2026-12-10",
-      "pm25": 64.5999984741211,
+      "date": "2026-12-08",
+      "pm25": 63.400001525878906,
       "level": "Dangereux",
       "region": "Nord-Ouest",
       "latitude": 6.3833,
@@ -566,19 +636,29 @@
       "message": "Restez a l interieur. Fenetres fermees. Evitez tout effort."
     },
     {
-      "city": "Bamenda",
-      "date": "2026-12-06",
-      "pm25": 63.29999923706055,
+      "city": "Wum",
+      "date": "2026-12-11",
+      "pm25": 63.400001525878906,
       "level": "Dangereux",
       "region": "Nord-Ouest",
-      "latitude": 5.9627,
-      "longitude": 10.1479,
+      "latitude": 6.3833,
+      "longitude": 10.0667,
+      "message": "Restez a l interieur. Fenetres fermees. Evitez tout effort."
+    },
+    {
+      "city": "Wum",
+      "date": "2026-12-10",
+      "pm25": 63.20000076293945,
+      "level": "Dangereux",
+      "region": "Nord-Ouest",
+      "latitude": 6.3833,
+      "longitude": 10.0667,
       "message": "Restez a l interieur. Fenetres fermees. Evitez tout effort."
     },
     {
       "city": "Tignere",
-      "date": "2026-12-06",
-      "pm25": 62.900001525878906,
+      "date": "2026-12-05",
+      "pm25": 62.70000076293945,
       "level": "Dangereux",
       "region": "Adamaoua",
       "latitude": 7.37,
@@ -586,29 +666,39 @@
       "message": "Restez a l interieur. Fenetres fermees. Evitez tout effort."
     },
     {
-      "city": "Foumban",
-      "date": "2026-12-04",
-      "pm25": 62.29999923706055,
+      "city": "Bamenda",
+      "date": "2026-12-09",
+      "pm25": 62.599998474121094,
       "level": "Dangereux",
-      "region": "Ouest",
-      "latitude": 5.7167,
-      "longitude": 10.9,
+      "region": "Nord-Ouest",
+      "latitude": 5.9627,
+      "longitude": 10.1479,
       "message": "Restez a l interieur. Fenetres fermees. Evitez tout effort."
     },
     {
-      "city": "Mbengwi",
-      "date": "2026-12-08",
-      "pm25": 62.20000076293945,
+      "city": "Wum",
+      "date": "2026-12-07",
+      "pm25": 62.400001525878906,
       "level": "Dangereux",
       "region": "Nord-Ouest",
-      "latitude": 5.9833,
-      "longitude": 10.0167,
+      "latitude": 6.3833,
+      "longitude": 10.0667,
+      "message": "Restez a l interieur. Fenetres fermees. Evitez tout effort."
+    },
+    {
+      "city": "Wum",
+      "date": "2026-12-09",
+      "pm25": 61.900001525878906,
+      "level": "Dangereux",
+      "region": "Nord-Ouest",
+      "latitude": 6.3833,
+      "longitude": 10.0667,
       "message": "Restez a l interieur. Fenetres fermees. Evitez tout effort."
     },
     {
       "city": "Mbengwi",
       "date": "2026-12-07",
-      "pm25": 61.900001525878906,
+      "pm25": 61.70000076293945,
       "level": "Dangereux",
       "region": "Nord-Ouest",
       "latitude": 5.9833,
@@ -616,9 +706,39 @@
       "message": "Restez a l interieur. Fenetres fermees. Evitez tout effort."
     },
     {
+      "city": "Tignere",
+      "date": "2026-12-06",
+      "pm25": 61.5,
+      "level": "Dangereux",
+      "region": "Adamaoua",
+      "latitude": 7.37,
+      "longitude": 12.65,
+      "message": "Restez a l interieur. Fenetres fermees. Evitez tout effort."
+    },
+    {
+      "city": "Ngaoundere",
+      "date": "2026-12-11",
+      "pm25": 60.900001525878906,
+      "level": "Dangereux",
+      "region": "Adamaoua",
+      "latitude": 7.3167,
+      "longitude": 13.5833,
+      "message": "Restez a l interieur. Fenetres fermees. Evitez tout effort."
+    },
+    {
+      "city": "Yokadouma",
+      "date": "2026-12-10",
+      "pm25": 60.79999923706055,
+      "level": "Dangereux",
+      "region": "Est",
+      "latitude": 3.5139,
+      "longitude": 15.0539,
+      "message": "Restez a l interieur. Fenetres fermees. Evitez tout effort."
+    },
+    {
       "city": "Wum",
-      "date": "2026-12-08",
-      "pm25": 61.79999923706055,
+      "date": "2026-12-05",
+      "pm25": 60.29999923706055,
       "level": "Dangereux",
       "region": "Nord-Ouest",
       "latitude": 6.3833,
@@ -628,7 +748,7 @@
     {
       "city": "Ngaoundere",
       "date": "2026-12-10",
-      "pm25": 61.70000076293945,
+      "pm25": 59.900001525878906,
       "level": "Dangereux",
       "region": "Adamaoua",
       "latitude": 7.3167,
@@ -636,29 +756,69 @@
       "message": "Restez a l interieur. Fenetres fermees. Evitez tout effort."
     },
     {
-      "city": "Bamenda",
-      "date": "2026-12-10",
-      "pm25": 61.599998474121094,
+      "city": "Foumban",
+      "date": "2026-12-11",
+      "pm25": 59.5,
       "level": "Dangereux",
-      "region": "Nord-Ouest",
-      "latitude": 5.9627,
-      "longitude": 10.1479,
+      "region": "Ouest",
+      "latitude": 5.7167,
+      "longitude": 10.9,
       "message": "Restez a l interieur. Fenetres fermees. Evitez tout effort."
     },
     {
-      "city": "Wum",
-      "date": "2026-12-07",
-      "pm25": 61.599998474121094,
+      "city": "Mbengwi",
+      "date": "2026-12-09",
+      "pm25": 59.099998474121094,
       "level": "Dangereux",
       "region": "Nord-Ouest",
-      "latitude": 6.3833,
-      "longitude": 10.0667,
+      "latitude": 5.9833,
+      "longitude": 10.0167,
+      "message": "Restez a l interieur. Fenetres fermees. Evitez tout effort."
+    },
+    {
+      "city": "Ngaoundere",
+      "date": "2026-12-09",
+      "pm25": 59.0,
+      "level": "Dangereux",
+      "region": "Adamaoua",
+      "latitude": 7.3167,
+      "longitude": 13.5833,
+      "message": "Restez a l interieur. Fenetres fermees. Evitez tout effort."
+    },
+    {
+      "city": "Ngaoundere",
+      "date": "2026-12-08",
+      "pm25": 58.400001525878906,
+      "level": "Dangereux",
+      "region": "Adamaoua",
+      "latitude": 7.3167,
+      "longitude": 13.5833,
+      "message": "Restez a l interieur. Fenetres fermees. Evitez tout effort."
+    },
+    {
+      "city": "Dschang",
+      "date": "2026-12-07",
+      "pm25": 58.20000076293945,
+      "level": "Dangereux",
+      "region": "Ouest",
+      "latitude": 5.45,
+      "longitude": 10.05,
+      "message": "Restez a l interieur. Fenetres fermees. Evitez tout effort."
+    },
+    {
+      "city": "Mbouda",
+      "date": "2026-12-05",
+      "pm25": 58.0,
+      "level": "Dangereux",
+      "region": "Ouest",
+      "latitude": 5.6167,
+      "longitude": 10.2667,
       "message": "Restez a l interieur. Fenetres fermees. Evitez tout effort."
     },
     {
       "city": "Kumbo",
-      "date": "2026-12-10",
-      "pm25": 61.400001525878906,
+      "date": "2026-12-11",
+      "pm25": 57.70000076293945,
       "level": "Dangereux",
       "region": "Nord-Ouest",
       "latitude": 6.2,
@@ -666,99 +826,9 @@
       "message": "Restez a l interieur. Fenetres fermees. Evitez tout effort."
     },
     {
-      "city": "Bamenda",
-      "date": "2026-12-09",
-      "pm25": 60.29999923706055,
-      "level": "Dangereux",
-      "region": "Nord-Ouest",
-      "latitude": 5.9627,
-      "longitude": 10.1479,
-      "message": "Restez a l interieur. Fenetres fermees. Evitez tout effort."
-    },
-    {
-      "city": "Wum",
-      "date": "2026-12-09",
-      "pm25": 60.20000076293945,
-      "level": "Dangereux",
-      "region": "Nord-Ouest",
-      "latitude": 6.3833,
-      "longitude": 10.0667,
-      "message": "Restez a l interieur. Fenetres fermees. Evitez tout effort."
-    },
-    {
-      "city": "Foumban",
-      "date": "2026-12-06",
-      "pm25": 60.0,
-      "level": "Dangereux",
-      "region": "Ouest",
-      "latitude": 5.7167,
-      "longitude": 10.9,
-      "message": "Restez a l interieur. Fenetres fermees. Evitez tout effort."
-    },
-    {
-      "city": "Mbouda",
-      "date": "2026-12-05",
-      "pm25": 59.900001525878906,
-      "level": "Dangereux",
-      "region": "Ouest",
-      "latitude": 5.6167,
-      "longitude": 10.2667,
-      "message": "Restez a l interieur. Fenetres fermees. Evitez tout effort."
-    },
-    {
-      "city": "Tignere",
-      "date": "2026-12-05",
-      "pm25": 59.79999923706055,
-      "level": "Dangereux",
-      "region": "Adamaoua",
-      "latitude": 7.37,
-      "longitude": 12.65,
-      "message": "Restez a l interieur. Fenetres fermees. Evitez tout effort."
-    },
-    {
-      "city": "Mbouda",
-      "date": "2026-12-06",
-      "pm25": 59.599998474121094,
-      "level": "Dangereux",
-      "region": "Ouest",
-      "latitude": 5.6167,
-      "longitude": 10.2667,
-      "message": "Restez a l interieur. Fenetres fermees. Evitez tout effort."
-    },
-    {
-      "city": "Foumban",
-      "date": "2026-12-05",
-      "pm25": 59.29999923706055,
-      "level": "Dangereux",
-      "region": "Ouest",
-      "latitude": 5.7167,
-      "longitude": 10.9,
-      "message": "Restez a l interieur. Fenetres fermees. Evitez tout effort."
-    },
-    {
-      "city": "Foumban",
-      "date": "2026-12-07",
-      "pm25": 59.20000076293945,
-      "level": "Dangereux",
-      "region": "Ouest",
-      "latitude": 5.7167,
-      "longitude": 10.9,
-      "message": "Restez a l interieur. Fenetres fermees. Evitez tout effort."
-    },
-    {
-      "city": "Mbengwi",
-      "date": "2026-12-10",
-      "pm25": 59.099998474121094,
-      "level": "Dangereux",
-      "region": "Nord-Ouest",
-      "latitude": 5.9833,
-      "longitude": 10.0167,
-      "message": "Restez a l interieur. Fenetres fermees. Evitez tout effort."
-    },
-    {
       "city": "Ngaoundere",
-      "date": "2026-12-09",
-      "pm25": 59.099998474121094,
+      "date": "2026-12-07",
+      "pm25": 57.70000076293945,
       "level": "Dangereux",
       "region": "Adamaoua",
       "latitude": 7.3167,
@@ -768,7 +838,7 @@
     {
       "city": "Mbouda",
       "date": "2026-12-07",
-      "pm25": 58.70000076293945,
+      "pm25": 57.599998474121094,
       "level": "Dangereux",
       "region": "Ouest",
       "latitude": 5.6167,
@@ -776,68 +846,18 @@
       "message": "Restez a l interieur. Fenetres fermees. Evitez tout effort."
     },
     {
-      "city": "Tignere",
-      "date": "2026-12-04",
-      "pm25": 58.70000076293945,
+      "city": "Kumbo",
+      "date": "2026-12-09",
+      "pm25": 57.400001525878906,
       "level": "Dangereux",
-      "region": "Adamaoua",
-      "latitude": 7.37,
-      "longitude": 12.65,
+      "region": "Nord-Ouest",
+      "latitude": 6.2,
+      "longitude": 10.6667,
       "message": "Restez a l interieur. Fenetres fermees. Evitez tout effort."
     },
     {
-      "city": "Mbouda",
-      "date": "2026-12-10",
-      "pm25": 58.5,
-      "level": "Dangereux",
-      "region": "Ouest",
-      "latitude": 5.6167,
-      "longitude": 10.2667,
-      "message": "Restez a l interieur. Fenetres fermees. Evitez tout effort."
-    },
-    {
-      "city": "Mbengwi",
+      "city": "Wum",
       "date": "2026-12-06",
-      "pm25": 58.29999923706055,
-      "level": "Dangereux",
-      "region": "Nord-Ouest",
-      "latitude": 5.9833,
-      "longitude": 10.0167,
-      "message": "Restez a l interieur. Fenetres fermees. Evitez tout effort."
-    },
-    {
-      "city": "Ngaoundere",
-      "date": "2026-12-08",
-      "pm25": 58.29999923706055,
-      "level": "Dangereux",
-      "region": "Adamaoua",
-      "latitude": 7.3167,
-      "longitude": 13.5833,
-      "message": "Restez a l interieur. Fenetres fermees. Evitez tout effort."
-    },
-    {
-      "city": "Wum",
-      "date": "2026-12-05",
-      "pm25": 58.29999923706055,
-      "level": "Dangereux",
-      "region": "Nord-Ouest",
-      "latitude": 6.3833,
-      "longitude": 10.0667,
-      "message": "Restez a l interieur. Fenetres fermees. Evitez tout effort."
-    },
-    {
-      "city": "Foumban",
-      "date": "2026-12-10",
-      "pm25": 58.099998474121094,
-      "level": "Dangereux",
-      "region": "Ouest",
-      "latitude": 5.7167,
-      "longitude": 10.9,
-      "message": "Restez a l interieur. Fenetres fermees. Evitez tout effort."
-    },
-    {
-      "city": "Wum",
-      "date": "2026-12-04",
       "pm25": 57.400001525878906,
       "level": "Dangereux",
       "region": "Nord-Ouest",
@@ -846,49 +866,69 @@
       "message": "Restez a l interieur. Fenetres fermees. Evitez tout effort."
     },
     {
+      "city": "Mbouda",
+      "date": "2026-12-06",
+      "pm25": 57.29999923706055,
+      "level": "Dangereux",
+      "region": "Ouest",
+      "latitude": 5.6167,
+      "longitude": 10.2667,
+      "message": "Restez a l interieur. Fenetres fermees. Evitez tout effort."
+    },
+    {
+      "city": "Foumban",
+      "date": "2026-12-06",
+      "pm25": 57.099998474121094,
+      "level": "Dangereux",
+      "region": "Ouest",
+      "latitude": 5.7167,
+      "longitude": 10.9,
+      "message": "Restez a l interieur. Fenetres fermees. Evitez tout effort."
+    },
+    {
+      "city": "Foumban",
+      "date": "2026-12-07",
+      "pm25": 57.099998474121094,
+      "level": "Dangereux",
+      "region": "Ouest",
+      "latitude": 5.7167,
+      "longitude": 10.9,
+      "message": "Restez a l interieur. Fenetres fermees. Evitez tout effort."
+    },
+    {
+      "city": "Foumban",
+      "date": "2026-12-05",
+      "pm25": 57.0,
+      "level": "Dangereux",
+      "region": "Ouest",
+      "latitude": 5.7167,
+      "longitude": 10.9,
+      "message": "Restez a l interieur. Fenetres fermees. Evitez tout effort."
+    },
+    {
+      "city": "Foumban",
+      "date": "2026-12-10",
+      "pm25": 56.79999923706055,
+      "level": "Dangereux",
+      "region": "Ouest",
+      "latitude": 5.7167,
+      "longitude": 10.9,
+      "message": "Restez a l interieur. Fenetres fermees. Evitez tout effort."
+    },
+    {
       "city": "Kumbo",
-      "date": "2026-12-09",
-      "pm25": 57.20000076293945,
+      "date": "2026-12-10",
+      "pm25": 56.599998474121094,
       "level": "Dangereux",
       "region": "Nord-Ouest",
       "latitude": 6.2,
       "longitude": 10.6667,
-      "message": "Restez a l interieur. Fenetres fermees. Evitez tout effort."
-    },
-    {
-      "city": "Wum",
-      "date": "2026-12-06",
-      "pm25": 57.20000076293945,
-      "level": "Dangereux",
-      "region": "Nord-Ouest",
-      "latitude": 6.3833,
-      "longitude": 10.0667,
-      "message": "Restez a l interieur. Fenetres fermees. Evitez tout effort."
-    },
-    {
-      "city": "Poli",
-      "date": "2026-12-10",
-      "pm25": 56.5,
-      "level": "Dangereux",
-      "region": "Nord",
-      "latitude": 8.4667,
-      "longitude": 13.24,
       "message": "Restez a l interieur. Fenetres fermees. Evitez tout effort."
     },
     {
       "city": "Ngaoundere",
       "date": "2026-12-05",
-      "pm25": 56.099998474121094,
-      "level": "Dangereux",
-      "region": "Adamaoua",
-      "latitude": 7.3167,
-      "longitude": 13.5833,
-      "message": "Restez a l interieur. Fenetres fermees. Evitez tout effort."
-    },
-    {
-      "city": "Ngaoundere",
-      "date": "2026-12-07",
-      "pm25": 56.099998474121094,
+      "pm25": 56.5,
       "level": "Dangereux",
       "region": "Adamaoua",
       "latitude": 7.3167,
@@ -897,8 +937,8 @@
     },
     {
       "city": "Kumbo",
-      "date": "2026-12-08",
-      "pm25": 55.900001525878906,
+      "date": "2026-12-07",
+      "pm25": 56.099998474121094,
       "level": "Dangereux",
       "region": "Nord-Ouest",
       "latitude": 6.2,
@@ -906,8 +946,18 @@
       "message": "Restez a l interieur. Fenetres fermees. Evitez tout effort."
     },
     {
+      "city": "Foumban",
+      "date": "2026-12-08",
+      "pm25": 55.900001525878906,
+      "level": "Dangereux",
+      "region": "Ouest",
+      "latitude": 5.7167,
+      "longitude": 10.9,
+      "message": "Restez a l interieur. Fenetres fermees. Evitez tout effort."
+    },
+    {
       "city": "Kumbo",
-      "date": "2026-12-07",
+      "date": "2026-12-08",
       "pm25": 55.599998474121094,
       "level": "Dangereux",
       "region": "Nord-Ouest",
@@ -916,309 +966,69 @@
       "message": "Restez a l interieur. Fenetres fermees. Evitez tout effort."
     },
     {
-      "city": "Dschang",
-      "date": "2026-12-07",
-      "pm25": 55.5,
+      "city": "Poli",
+      "date": "2026-12-05",
+      "pm25": 55.599998474121094,
       "level": "Dangereux",
-      "region": "Ouest",
-      "latitude": 5.45,
-      "longitude": 10.05,
+      "region": "Nord",
+      "latitude": 8.4667,
+      "longitude": 13.24,
       "message": "Restez a l interieur. Fenetres fermees. Evitez tout effort."
     },
     {
       "city": "Kumbo",
-      "date": "2026-12-06",
-      "pm25": 55.5,
-      "level": "Dangereux",
-      "region": "Nord-Ouest",
-      "latitude": 6.2,
-      "longitude": 10.6667,
-      "message": "Restez a l interieur. Fenetres fermees. Evitez tout effort."
-    },
-    {
-      "city": "Kumbo",
-      "date": "2026-12-04",
-      "pm25": 55.29999923706055,
-      "level": "Dangereux",
-      "region": "Nord-Ouest",
-      "latitude": 6.2,
-      "longitude": 10.6667,
-      "message": "Restez a l interieur. Fenetres fermees. Evitez tout effort."
-    },
-    {
-      "city": "Ngaoundere",
       "date": "2026-12-06",
       "pm25": 55.20000076293945,
       "level": "Dangereux",
-      "region": "Adamaoua",
-      "latitude": 7.3167,
-      "longitude": 13.5833,
-      "message": "Restez a l interieur. Fenetres fermees. Evitez tout effort."
-    },
-    {
-      "city": "Bertoua",
-      "date": "2026-12-08",
-      "pm25": 55.099998474121094,
-      "level": "Dangereux",
-      "region": "Est",
-      "latitude": 4.5778,
-      "longitude": 13.6833,
-      "message": "Restez a l interieur. Fenetres fermees. Evitez tout effort."
-    },
-    {
-      "city": "Meiganga",
-      "date": "2026-12-10",
-      "pm25": 55.099998474121094,
-      "level": "Dangereux",
-      "region": "Adamaoua",
-      "latitude": 6.5167,
-      "longitude": 14.2833,
-      "message": "Restez a l interieur. Fenetres fermees. Evitez tout effort."
-    },
-    {
-      "city": "Foumban",
-      "date": "2026-12-08",
-      "pm25": 55.0,
-      "level": "Dangereux",
-      "region": "Ouest",
-      "latitude": 5.7167,
-      "longitude": 10.9,
-      "message": "Restez a l interieur. Fenetres fermees. Evitez tout effort."
-    },
-    {
-      "city": "Ngaoundere",
-      "date": "2026-12-04",
-      "pm25": 54.70000076293945,
-      "level": "Tres Mauvais",
-      "region": "Adamaoua",
-      "latitude": 7.3167,
-      "longitude": 13.5833,
-      "message": "Evitez les activites physiques en exterieur. Masque recommande."
-    },
-    {
-      "city": "Mbengwi",
-      "date": "2026-12-09",
-      "pm25": 54.5,
-      "level": "Tres Mauvais",
-      "region": "Nord-Ouest",
-      "latitude": 5.9833,
-      "longitude": 10.0167,
-      "message": "Evitez les activites physiques en exterieur. Masque recommande."
-    },
-    {
-      "city": "Kumbo",
-      "date": "2026-12-05",
-      "pm25": 54.20000076293945,
-      "level": "Tres Mauvais",
       "region": "Nord-Ouest",
       "latitude": 6.2,
       "longitude": 10.6667,
-      "message": "Evitez les activites physiques en exterieur. Masque recommande."
-    },
-    {
-      "city": "Foumban",
-      "date": "2026-12-09",
-      "pm25": 54.099998474121094,
-      "level": "Tres Mauvais",
-      "region": "Ouest",
-      "latitude": 5.7167,
-      "longitude": 10.9,
-      "message": "Evitez les activites physiques en exterieur. Masque recommande."
-    },
-    {
-      "city": "Dschang",
-      "date": "2026-12-10",
-      "pm25": 53.5,
-      "level": "Tres Mauvais",
-      "region": "Ouest",
-      "latitude": 5.45,
-      "longitude": 10.05,
-      "message": "Evitez les activites physiques en exterieur. Masque recommande."
-    },
-    {
-      "city": "Poli",
-      "date": "2026-12-09",
-      "pm25": 53.5,
-      "level": "Tres Mauvais",
-      "region": "Nord",
-      "latitude": 8.4667,
-      "longitude": 13.24,
-      "message": "Evitez les activites physiques en exterieur. Masque recommande."
-    },
-    {
-      "city": "Meiganga",
-      "date": "2026-12-07",
-      "pm25": 53.29999923706055,
-      "level": "Tres Mauvais",
-      "region": "Adamaoua",
-      "latitude": 6.5167,
-      "longitude": 14.2833,
-      "message": "Evitez les activites physiques en exterieur. Masque recommande."
-    },
-    {
-      "city": "Mbouda",
-      "date": "2026-12-09",
-      "pm25": 53.20000076293945,
-      "level": "Tres Mauvais",
-      "region": "Ouest",
-      "latitude": 5.6167,
-      "longitude": 10.2667,
-      "message": "Evitez les activites physiques en exterieur. Masque recommande."
-    },
-    {
-      "city": "Meiganga",
-      "date": "2026-12-08",
-      "pm25": 53.20000076293945,
-      "level": "Tres Mauvais",
-      "region": "Adamaoua",
-      "latitude": 6.5167,
-      "longitude": 14.2833,
-      "message": "Evitez les activites physiques en exterieur. Masque recommande."
-    },
-    {
-      "city": "Meiganga",
-      "date": "2026-12-09",
-      "pm25": 53.099998474121094,
-      "level": "Tres Mauvais",
-      "region": "Adamaoua",
-      "latitude": 6.5167,
-      "longitude": 14.2833,
-      "message": "Evitez les activites physiques en exterieur. Masque recommande."
-    },
-    {
-      "city": "Meiganga",
-      "date": "2026-12-04",
-      "pm25": 52.70000076293945,
-      "level": "Tres Mauvais",
-      "region": "Adamaoua",
-      "latitude": 6.5167,
-      "longitude": 14.2833,
-      "message": "Evitez les activites physiques en exterieur. Masque recommande."
+      "message": "Restez a l interieur. Fenetres fermees. Evitez tout effort."
     },
     {
       "city": "Mbouda",
       "date": "2026-12-08",
-      "pm25": 52.400001525878906,
-      "level": "Tres Mauvais",
+      "pm25": 55.099998474121094,
+      "level": "Dangereux",
       "region": "Ouest",
       "latitude": 5.6167,
       "longitude": 10.2667,
-      "message": "Evitez les activites physiques en exterieur. Masque recommande."
+      "message": "Restez a l interieur. Fenetres fermees. Evitez tout effort."
     },
     {
       "city": "Bertoua",
-      "date": "2026-12-09",
-      "pm25": 52.29999923706055,
-      "level": "Tres Mauvais",
+      "date": "2026-12-08",
+      "pm25": 55.0,
+      "level": "Dangereux",
       "region": "Est",
       "latitude": 4.5778,
       "longitude": 13.6833,
-      "message": "Evitez les activites physiques en exterieur. Masque recommande."
+      "message": "Restez a l interieur. Fenetres fermees. Evitez tout effort."
     },
     {
-      "city": "Dschang",
+      "city": "Meiganga",
       "date": "2026-12-09",
-      "pm25": 52.0,
-      "level": "Tres Mauvais",
-      "region": "Ouest",
-      "latitude": 5.45,
-      "longitude": 10.05,
-      "message": "Evitez les activites physiques en exterieur. Masque recommande."
-    },
-    {
-      "city": "Garoua",
-      "date": "2026-12-05",
-      "pm25": 51.79999923706055,
-      "level": "Tres Mauvais",
-      "region": "Nord",
-      "latitude": 9.2992,
-      "longitude": 13.3954,
-      "message": "Evitez les activites physiques en exterieur. Masque recommande."
-    },
-    {
-      "city": "Tibati",
-      "date": "2026-12-04",
-      "pm25": 51.70000076293945,
-      "level": "Tres Mauvais",
+      "pm25": 55.0,
+      "level": "Dangereux",
       "region": "Adamaoua",
-      "latitude": 6.4667,
-      "longitude": 12.6167,
-      "message": "Evitez les activites physiques en exterieur. Masque recommande."
-    },
-    {
-      "city": "Poli",
-      "date": "2026-12-07",
-      "pm25": 51.29999923706055,
-      "level": "Tres Mauvais",
-      "region": "Nord",
-      "latitude": 8.4667,
-      "longitude": 13.24,
-      "message": "Evitez les activites physiques en exterieur. Masque recommande."
-    },
-    {
-      "city": "Batouri",
-      "date": "2026-12-04",
-      "pm25": 51.0,
-      "level": "Tres Mauvais",
-      "region": "Est",
-      "latitude": 4.4333,
-      "longitude": 14.3667,
-      "message": "Evitez les activites physiques en exterieur. Masque recommande."
+      "latitude": 6.5167,
+      "longitude": 14.2833,
+      "message": "Restez a l interieur. Fenetres fermees. Evitez tout effort."
     },
     {
       "city": "Dschang",
-      "date": "2026-12-08",
-      "pm25": 51.0,
+      "date": "2026-12-06",
+      "pm25": 54.79999923706055,
       "level": "Tres Mauvais",
       "region": "Ouest",
       "latitude": 5.45,
       "longitude": 10.05,
-      "message": "Evitez les activites physiques en exterieur. Masque recommande."
-    },
-    {
-      "city": "Batouri",
-      "date": "2026-12-07",
-      "pm25": 50.79999923706055,
-      "level": "Tres Mauvais",
-      "region": "Est",
-      "latitude": 4.4333,
-      "longitude": 14.3667,
-      "message": "Evitez les activites physiques en exterieur. Masque recommande."
-    },
-    {
-      "city": "Garoua",
-      "date": "2026-12-10",
-      "pm25": 50.5,
-      "level": "Tres Mauvais",
-      "region": "Nord",
-      "latitude": 9.2992,
-      "longitude": 13.3954,
-      "message": "Evitez les activites physiques en exterieur. Masque recommande."
-    },
-    {
-      "city": "Poli",
-      "date": "2026-12-05",
-      "pm25": 50.29999923706055,
-      "level": "Tres Mauvais",
-      "region": "Nord",
-      "latitude": 8.4667,
-      "longitude": 13.24,
-      "message": "Evitez les activites physiques en exterieur. Masque recommande."
-    },
-    {
-      "city": "Batouri",
-      "date": "2026-12-10",
-      "pm25": 50.20000076293945,
-      "level": "Tres Mauvais",
-      "region": "Est",
-      "latitude": 4.4333,
-      "longitude": 14.3667,
       "message": "Evitez les activites physiques en exterieur. Masque recommande."
     },
     {
       "city": "Yokadouma",
-      "date": "2026-12-07",
-      "pm25": 50.0,
+      "date": "2026-12-09",
+      "pm25": 54.79999923706055,
       "level": "Tres Mauvais",
       "region": "Est",
       "latitude": 3.5139,
@@ -1226,8 +1036,238 @@
       "message": "Evitez les activites physiques en exterieur. Masque recommande."
     },
     {
+      "city": "Meiganga",
+      "date": "2026-12-10",
+      "pm25": 54.29999923706055,
+      "level": "Tres Mauvais",
+      "region": "Adamaoua",
+      "latitude": 6.5167,
+      "longitude": 14.2833,
+      "message": "Evitez les activites physiques en exterieur. Masque recommande."
+    },
+    {
+      "city": "Dschang",
+      "date": "2026-12-10",
+      "pm25": 54.20000076293945,
+      "level": "Tres Mauvais",
+      "region": "Ouest",
+      "latitude": 5.45,
+      "longitude": 10.05,
+      "message": "Evitez les activites physiques en exterieur. Masque recommande."
+    },
+    {
+      "city": "Kumbo",
+      "date": "2026-12-05",
+      "pm25": 54.0,
+      "level": "Tres Mauvais",
+      "region": "Nord-Ouest",
+      "latitude": 6.2,
+      "longitude": 10.6667,
+      "message": "Evitez les activites physiques en exterieur. Masque recommande."
+    },
+    {
+      "city": "Meiganga",
+      "date": "2026-12-11",
+      "pm25": 53.599998474121094,
+      "level": "Tres Mauvais",
+      "region": "Adamaoua",
+      "latitude": 6.5167,
+      "longitude": 14.2833,
+      "message": "Evitez les activites physiques en exterieur. Masque recommande."
+    },
+    {
+      "city": "Foumban",
+      "date": "2026-12-09",
+      "pm25": 53.5,
+      "level": "Tres Mauvais",
+      "region": "Ouest",
+      "latitude": 5.7167,
+      "longitude": 10.9,
+      "message": "Evitez les activites physiques en exterieur. Masque recommande."
+    },
+    {
+      "city": "Mbouda",
+      "date": "2026-12-09",
+      "pm25": 53.5,
+      "level": "Tres Mauvais",
+      "region": "Ouest",
+      "latitude": 5.6167,
+      "longitude": 10.2667,
+      "message": "Evitez les activites physiques en exterieur. Masque recommande."
+    },
+    {
+      "city": "Batouri",
+      "date": "2026-12-08",
+      "pm25": 53.29999923706055,
+      "level": "Tres Mauvais",
+      "region": "Est",
+      "latitude": 4.4333,
+      "longitude": 14.3667,
+      "message": "Evitez les activites physiques en exterieur. Masque recommande."
+    },
+    {
+      "city": "Dschang",
+      "date": "2026-12-08",
+      "pm25": 53.29999923706055,
+      "level": "Tres Mauvais",
+      "region": "Ouest",
+      "latitude": 5.45,
+      "longitude": 10.05,
+      "message": "Evitez les activites physiques en exterieur. Masque recommande."
+    },
+    {
       "city": "Bertoua",
-      "date": "2026-12-04",
+      "date": "2026-12-10",
+      "pm25": 53.20000076293945,
+      "level": "Tres Mauvais",
+      "region": "Est",
+      "latitude": 4.5778,
+      "longitude": 13.6833,
+      "message": "Evitez les activites physiques en exterieur. Masque recommande."
+    },
+    {
+      "city": "Ngaoundere",
+      "date": "2026-12-06",
+      "pm25": 53.0,
+      "level": "Tres Mauvais",
+      "region": "Adamaoua",
+      "latitude": 7.3167,
+      "longitude": 13.5833,
+      "message": "Evitez les activites physiques en exterieur. Masque recommande."
+    },
+    {
+      "city": "Mbouda",
+      "date": "2026-12-10",
+      "pm25": 52.900001525878906,
+      "level": "Tres Mauvais",
+      "region": "Ouest",
+      "latitude": 5.6167,
+      "longitude": 10.2667,
+      "message": "Evitez les activites physiques en exterieur. Masque recommande."
+    },
+    {
+      "city": "Tibati",
+      "date": "2026-12-08",
+      "pm25": 52.400001525878906,
+      "level": "Tres Mauvais",
+      "region": "Adamaoua",
+      "latitude": 6.4667,
+      "longitude": 12.6167,
+      "message": "Evitez les activites physiques en exterieur. Masque recommande."
+    },
+    {
+      "city": "Dschang",
+      "date": "2026-12-09",
+      "pm25": 52.29999923706055,
+      "level": "Tres Mauvais",
+      "region": "Ouest",
+      "latitude": 5.45,
+      "longitude": 10.05,
+      "message": "Evitez les activites physiques en exterieur. Masque recommande."
+    },
+    {
+      "city": "Meiganga",
+      "date": "2026-12-08",
+      "pm25": 52.099998474121094,
+      "level": "Tres Mauvais",
+      "region": "Adamaoua",
+      "latitude": 6.5167,
+      "longitude": 14.2833,
+      "message": "Evitez les activites physiques en exterieur. Masque recommande."
+    },
+    {
+      "city": "Poli",
+      "date": "2026-12-07",
+      "pm25": 51.599998474121094,
+      "level": "Tres Mauvais",
+      "region": "Nord",
+      "latitude": 8.4667,
+      "longitude": 13.24,
+      "message": "Evitez les activites physiques en exterieur. Masque recommande."
+    },
+    {
+      "city": "Meiganga",
+      "date": "2026-12-07",
+      "pm25": 51.20000076293945,
+      "level": "Tres Mauvais",
+      "region": "Adamaoua",
+      "latitude": 6.5167,
+      "longitude": 14.2833,
+      "message": "Evitez les activites physiques en exterieur. Masque recommande."
+    },
+    {
+      "city": "Tibati",
+      "date": "2026-12-05",
+      "pm25": 51.0,
+      "level": "Tres Mauvais",
+      "region": "Adamaoua",
+      "latitude": 6.4667,
+      "longitude": 12.6167,
+      "message": "Evitez les activites physiques en exterieur. Masque recommande."
+    },
+    {
+      "city": "Nkongsamba",
+      "date": "2026-12-07",
+      "pm25": 50.70000076293945,
+      "level": "Tres Mauvais",
+      "region": "Littoral",
+      "latitude": 4.95,
+      "longitude": 9.9333,
+      "message": "Evitez les activites physiques en exterieur. Masque recommande."
+    },
+    {
+      "city": "Tibati",
+      "date": "2026-12-07",
+      "pm25": 50.5,
+      "level": "Tres Mauvais",
+      "region": "Adamaoua",
+      "latitude": 6.4667,
+      "longitude": 12.6167,
+      "message": "Evitez les activites physiques en exterieur. Masque recommande."
+    },
+    {
+      "city": "Batouri",
+      "date": "2026-12-07",
+      "pm25": 50.400001525878906,
+      "level": "Tres Mauvais",
+      "region": "Est",
+      "latitude": 4.4333,
+      "longitude": 14.3667,
+      "message": "Evitez les activites physiques en exterieur. Masque recommande."
+    },
+    {
+      "city": "Nkongsamba",
+      "date": "2026-12-08",
+      "pm25": 50.0,
+      "level": "Tres Mauvais",
+      "region": "Littoral",
+      "latitude": 4.95,
+      "longitude": 9.9333,
+      "message": "Evitez les activites physiques en exterieur. Masque recommande."
+    },
+    {
+      "city": "Poli",
+      "date": "2026-12-09",
+      "pm25": 49.79999923706055,
+      "level": "Tres Mauvais",
+      "region": "Nord",
+      "latitude": 8.4667,
+      "longitude": 13.24,
+      "message": "Evitez les activites physiques en exterieur. Masque recommande."
+    },
+    {
+      "city": "Poli",
+      "date": "2026-12-10",
+      "pm25": 49.70000076293945,
+      "level": "Tres Mauvais",
+      "region": "Nord",
+      "latitude": 8.4667,
+      "longitude": 13.24,
+      "message": "Evitez les activites physiques en exterieur. Masque recommande."
+    },
+    {
+      "city": "Bertoua",
+      "date": "2026-12-07",
       "pm25": 49.5,
       "level": "Tres Mauvais",
       "region": "Est",
@@ -1236,29 +1276,9 @@
       "message": "Evitez les activites physiques en exterieur. Masque recommande."
     },
     {
-      "city": "Nkongsamba",
-      "date": "2026-12-08",
-      "pm25": 49.29999923706055,
-      "level": "Tres Mauvais",
-      "region": "Littoral",
-      "latitude": 4.95,
-      "longitude": 9.9333,
-      "message": "Evitez les activites physiques en exterieur. Masque recommande."
-    },
-    {
-      "city": "Yokadouma",
-      "date": "2026-12-09",
-      "pm25": 49.099998474121094,
-      "level": "Tres Mauvais",
-      "region": "Est",
-      "latitude": 3.5139,
-      "longitude": 15.0539,
-      "message": "Evitez les activites physiques en exterieur. Masque recommande."
-    },
-    {
       "city": "Batouri",
       "date": "2026-12-09",
-      "pm25": 49.0,
+      "pm25": 49.29999923706055,
       "level": "Tres Mauvais",
       "region": "Est",
       "latitude": 4.4333,
@@ -1266,39 +1286,9 @@
       "message": "Evitez les activites physiques en exterieur. Masque recommande."
     },
     {
-      "city": "Tibati",
-      "date": "2026-12-08",
-      "pm25": 48.900001525878906,
-      "level": "Tres Mauvais",
-      "region": "Adamaoua",
-      "latitude": 6.4667,
-      "longitude": 12.6167,
-      "message": "Evitez les activites physiques en exterieur. Masque recommande."
-    },
-    {
-      "city": "Yokadouma",
-      "date": "2026-12-04",
-      "pm25": 48.900001525878906,
-      "level": "Tres Mauvais",
-      "region": "Est",
-      "latitude": 3.5139,
-      "longitude": 15.0539,
-      "message": "Evitez les activites physiques en exterieur. Masque recommande."
-    },
-    {
-      "city": "Meiganga",
-      "date": "2026-12-06",
-      "pm25": 48.70000076293945,
-      "level": "Tres Mauvais",
-      "region": "Adamaoua",
-      "latitude": 6.5167,
-      "longitude": 14.2833,
-      "message": "Evitez les activites physiques en exterieur. Masque recommande."
-    },
-    {
       "city": "Buea",
-      "date": "2026-12-08",
-      "pm25": 48.599998474121094,
+      "date": "2026-12-11",
+      "pm25": 49.099998474121094,
       "level": "Tres Mauvais",
       "region": "Sud-Ouest",
       "latitude": 4.1667,
@@ -1306,39 +1296,9 @@
       "message": "Evitez les activites physiques en exterieur. Masque recommande."
     },
     {
-      "city": "Yokadouma",
-      "date": "2026-12-10",
-      "pm25": 48.400001525878906,
-      "level": "Tres Mauvais",
-      "region": "Est",
-      "latitude": 3.5139,
-      "longitude": 15.0539,
-      "message": "Evitez les activites physiques en exterieur. Masque recommande."
-    },
-    {
-      "city": "Tibati",
-      "date": "2026-12-10",
-      "pm25": 48.20000076293945,
-      "level": "Tres Mauvais",
-      "region": "Adamaoua",
-      "latitude": 6.4667,
-      "longitude": 12.6167,
-      "message": "Evitez les activites physiques en exterieur. Masque recommande."
-    },
-    {
-      "city": "Garoua",
-      "date": "2026-12-07",
-      "pm25": 48.099998474121094,
-      "level": "Tres Mauvais",
-      "region": "Nord",
-      "latitude": 9.2992,
-      "longitude": 13.3954,
-      "message": "Evitez les activites physiques en exterieur. Masque recommande."
-    },
-    {
       "city": "Poli",
       "date": "2026-12-06",
-      "pm25": 47.79999923706055,
+      "pm25": 49.0,
       "level": "Tres Mauvais",
       "region": "Nord",
       "latitude": 8.4667,
@@ -1346,9 +1306,49 @@
       "message": "Evitez les activites physiques en exterieur. Masque recommande."
     },
     {
+      "city": "Poli",
+      "date": "2026-12-11",
+      "pm25": 49.0,
+      "level": "Tres Mauvais",
+      "region": "Nord",
+      "latitude": 8.4667,
+      "longitude": 13.24,
+      "message": "Evitez les activites physiques en exterieur. Masque recommande."
+    },
+    {
+      "city": "Bertoua",
+      "date": "2026-12-09",
+      "pm25": 48.900001525878906,
+      "level": "Tres Mauvais",
+      "region": "Est",
+      "latitude": 4.5778,
+      "longitude": 13.6833,
+      "message": "Evitez les activites physiques en exterieur. Masque recommande."
+    },
+    {
+      "city": "Meiganga",
+      "date": "2026-12-05",
+      "pm25": 48.900001525878906,
+      "level": "Tres Mauvais",
+      "region": "Adamaoua",
+      "latitude": 6.5167,
+      "longitude": 14.2833,
+      "message": "Evitez les activites physiques en exterieur. Masque recommande."
+    },
+    {
+      "city": "Garoua",
+      "date": "2026-12-11",
+      "pm25": 48.79999923706055,
+      "level": "Tres Mauvais",
+      "region": "Nord",
+      "latitude": 9.2992,
+      "longitude": 13.3954,
+      "message": "Evitez les activites physiques en exterieur. Masque recommande."
+    },
+    {
       "city": "Abong-Mbang",
       "date": "2026-12-09",
-      "pm25": 47.70000076293945,
+      "pm25": 48.70000076293945,
       "level": "Tres Mauvais",
       "region": "Est",
       "latitude": 3.9833,
@@ -1357,8 +1357,8 @@
     },
     {
       "city": "Nkongsamba",
-      "date": "2026-12-07",
-      "pm25": 47.599998474121094,
+      "date": "2026-12-10",
+      "pm25": 48.70000076293945,
       "level": "Tres Mauvais",
       "region": "Littoral",
       "latitude": 4.95,
@@ -1366,9 +1366,29 @@
       "message": "Evitez les activites physiques en exterieur. Masque recommande."
     },
     {
+      "city": "Tibati",
+      "date": "2026-12-10",
+      "pm25": 48.5,
+      "level": "Tres Mauvais",
+      "region": "Adamaoua",
+      "latitude": 6.4667,
+      "longitude": 12.6167,
+      "message": "Evitez les activites physiques en exterieur. Masque recommande."
+    },
+    {
+      "city": "Tibati",
+      "date": "2026-12-11",
+      "pm25": 48.5,
+      "level": "Tres Mauvais",
+      "region": "Adamaoua",
+      "latitude": 6.4667,
+      "longitude": 12.6167,
+      "message": "Evitez les activites physiques en exterieur. Masque recommande."
+    },
+    {
       "city": "Batouri",
-      "date": "2026-12-08",
-      "pm25": 47.5,
+      "date": "2026-12-10",
+      "pm25": 48.400001525878906,
       "level": "Tres Mauvais",
       "region": "Est",
       "latitude": 4.4333,
@@ -1376,9 +1396,19 @@
       "message": "Evitez les activites physiques en exterieur. Masque recommande."
     },
     {
+      "city": "Garoua",
+      "date": "2026-12-10",
+      "pm25": 48.400001525878906,
+      "level": "Tres Mauvais",
+      "region": "Nord",
+      "latitude": 9.2992,
+      "longitude": 13.3954,
+      "message": "Evitez les activites physiques en exterieur. Masque recommande."
+    },
+    {
       "city": "Buea",
-      "date": "2026-12-09",
-      "pm25": 47.099998474121094,
+      "date": "2026-12-10",
+      "pm25": 48.099998474121094,
       "level": "Tres Mauvais",
       "region": "Sud-Ouest",
       "latitude": 4.1667,
@@ -1386,39 +1416,19 @@
       "message": "Evitez les activites physiques en exterieur. Masque recommande."
     },
     {
-      "city": "Tibati",
-      "date": "2026-12-05",
-      "pm25": 47.0,
-      "level": "Tres Mauvais",
-      "region": "Adamaoua",
-      "latitude": 6.4667,
-      "longitude": 12.6167,
-      "message": "Evitez les activites physiques en exterieur. Masque recommande."
-    },
-    {
-      "city": "Tibati",
-      "date": "2026-12-06",
-      "pm25": 47.0,
-      "level": "Tres Mauvais",
-      "region": "Adamaoua",
-      "latitude": 6.4667,
-      "longitude": 12.6167,
-      "message": "Evitez les activites physiques en exterieur. Masque recommande."
-    },
-    {
-      "city": "Tibati",
+      "city": "Mamfe",
       "date": "2026-12-07",
-      "pm25": 46.70000076293945,
+      "pm25": 48.099998474121094,
       "level": "Tres Mauvais",
-      "region": "Adamaoua",
-      "latitude": 6.4667,
-      "longitude": 12.6167,
+      "region": "Sud-Ouest",
+      "latitude": 5.7667,
+      "longitude": 9.3167,
       "message": "Evitez les activites physiques en exterieur. Masque recommande."
     },
     {
       "city": "Tibati",
       "date": "2026-12-09",
-      "pm25": 46.099998474121094,
+      "pm25": 47.5,
       "level": "Tres Mauvais",
       "region": "Adamaoua",
       "latitude": 6.4667,
@@ -1426,39 +1436,19 @@
       "message": "Evitez les activites physiques en exterieur. Masque recommande."
     },
     {
-      "city": "Nkongsamba",
-      "date": "2026-12-10",
-      "pm25": 46.0,
+      "city": "Buea",
+      "date": "2026-12-08",
+      "pm25": 47.20000076293945,
       "level": "Tres Mauvais",
-      "region": "Littoral",
-      "latitude": 4.95,
-      "longitude": 9.9333,
-      "message": "Evitez les activites physiques en exterieur. Masque recommande."
-    },
-    {
-      "city": "Nkongsamba",
-      "date": "2026-12-09",
-      "pm25": 45.70000076293945,
-      "level": "Tres Mauvais",
-      "region": "Littoral",
-      "latitude": 4.95,
-      "longitude": 9.9333,
-      "message": "Evitez les activites physiques en exterieur. Masque recommande."
-    },
-    {
-      "city": "Loum",
-      "date": "2026-12-05",
-      "pm25": 45.5,
-      "level": "Tres Mauvais",
-      "region": "Littoral",
-      "latitude": 4.7167,
-      "longitude": 9.7333,
+      "region": "Sud-Ouest",
+      "latitude": 4.1667,
+      "longitude": 9.2333,
       "message": "Evitez les activites physiques en exterieur. Masque recommande."
     },
     {
       "city": "Meiganga",
-      "date": "2026-12-05",
-      "pm25": 45.400001525878906,
+      "date": "2026-12-06",
+      "pm25": 47.20000076293945,
       "level": "Tres Mauvais",
       "region": "Adamaoua",
       "latitude": 6.5167,
@@ -1466,59 +1456,29 @@
       "message": "Evitez les activites physiques en exterieur. Masque recommande."
     },
     {
-      "city": "Bertoua",
-      "date": "2026-12-10",
-      "pm25": 45.20000076293945,
+      "city": "Yokadouma",
+      "date": "2026-12-07",
+      "pm25": 47.099998474121094,
       "level": "Tres Mauvais",
       "region": "Est",
-      "latitude": 4.5778,
-      "longitude": 13.6833,
+      "latitude": 3.5139,
+      "longitude": 15.0539,
       "message": "Evitez les activites physiques en exterieur. Masque recommande."
     },
     {
-      "city": "Mamfe",
-      "date": "2026-12-07",
-      "pm25": 45.20000076293945,
-      "level": "Tres Mauvais",
-      "region": "Sud-Ouest",
-      "latitude": 5.7667,
-      "longitude": 9.3167,
-      "message": "Evitez les activites physiques en exterieur. Masque recommande."
-    },
-    {
-      "city": "Poli",
+      "city": "Akonolinga",
       "date": "2026-12-08",
-      "pm25": 45.099998474121094,
+      "pm25": 46.79999923706055,
       "level": "Tres Mauvais",
-      "region": "Nord",
-      "latitude": 8.4667,
-      "longitude": 13.24,
-      "message": "Evitez les activites physiques en exterieur. Masque recommande."
-    },
-    {
-      "city": "Loum",
-      "date": "2026-12-08",
-      "pm25": 44.70000076293945,
-      "level": "Tres Mauvais",
-      "region": "Littoral",
-      "latitude": 4.7167,
-      "longitude": 9.7333,
-      "message": "Evitez les activites physiques en exterieur. Masque recommande."
-    },
-    {
-      "city": "Touboro",
-      "date": "2026-12-04",
-      "pm25": 44.70000076293945,
-      "level": "Tres Mauvais",
-      "region": "Nord",
-      "latitude": 7.7667,
-      "longitude": 15.3667,
+      "region": "Centre",
+      "latitude": 3.7667,
+      "longitude": 12.25,
       "message": "Evitez les activites physiques en exterieur. Masque recommande."
     },
     {
       "city": "Buea",
-      "date": "2026-12-07",
-      "pm25": 44.5,
+      "date": "2026-12-09",
+      "pm25": 46.5,
       "level": "Tres Mauvais",
       "region": "Sud-Ouest",
       "latitude": 4.1667,
@@ -1526,39 +1486,69 @@
       "message": "Evitez les activites physiques en exterieur. Masque recommande."
     },
     {
-      "city": "Akonolinga",
-      "date": "2026-12-08",
-      "pm25": 44.0,
-      "level": "Tres Mauvais",
-      "region": "Centre",
-      "latitude": 3.7667,
-      "longitude": 12.25,
-      "message": "Evitez les activites physiques en exterieur. Masque recommande."
-    },
-    {
-      "city": "Nkongsamba",
-      "date": "2026-12-06",
-      "pm25": 43.70000076293945,
-      "level": "Tres Mauvais",
-      "region": "Littoral",
-      "latitude": 4.95,
-      "longitude": 9.9333,
-      "message": "Evitez les activites physiques en exterieur. Masque recommande."
-    },
-    {
       "city": "Mamfe",
-      "date": "2026-12-06",
-      "pm25": 43.599998474121094,
+      "date": "2026-12-10",
+      "pm25": 46.400001525878906,
       "level": "Tres Mauvais",
       "region": "Sud-Ouest",
       "latitude": 5.7667,
       "longitude": 9.3167,
+      "message": "Evitez les activites physiques en exterieur. Masque recommande."
+    },
+    {
+      "city": "Tibati",
+      "date": "2026-12-06",
+      "pm25": 46.29999923706055,
+      "level": "Tres Mauvais",
+      "region": "Adamaoua",
+      "latitude": 6.4667,
+      "longitude": 12.6167,
+      "message": "Evitez les activites physiques en exterieur. Masque recommande."
+    },
+    {
+      "city": "Poli",
+      "date": "2026-12-08",
+      "pm25": 45.900001525878906,
+      "level": "Tres Mauvais",
+      "region": "Nord",
+      "latitude": 8.4667,
+      "longitude": 13.24,
+      "message": "Evitez les activites physiques en exterieur. Masque recommande."
+    },
+    {
+      "city": "Buea",
+      "date": "2026-12-07",
+      "pm25": 45.599998474121094,
+      "level": "Tres Mauvais",
+      "region": "Sud-Ouest",
+      "latitude": 4.1667,
+      "longitude": 9.2333,
+      "message": "Evitez les activites physiques en exterieur. Masque recommande."
+    },
+    {
+      "city": "Loum",
+      "date": "2026-12-08",
+      "pm25": 45.099998474121094,
+      "level": "Tres Mauvais",
+      "region": "Littoral",
+      "latitude": 4.7167,
+      "longitude": 9.7333,
+      "message": "Evitez les activites physiques en exterieur. Masque recommande."
+    },
+    {
+      "city": "Nkongsamba",
+      "date": "2026-12-09",
+      "pm25": 45.0,
+      "level": "Tres Mauvais",
+      "region": "Littoral",
+      "latitude": 4.95,
+      "longitude": 9.9333,
       "message": "Evitez les activites physiques en exterieur. Masque recommande."
     },
     {
       "city": "Akonolinga",
       "date": "2026-12-09",
-      "pm25": 43.5,
+      "pm25": 44.900001525878906,
       "level": "Tres Mauvais",
       "region": "Centre",
       "latitude": 3.7667,
@@ -1566,29 +1556,19 @@
       "message": "Evitez les activites physiques en exterieur. Masque recommande."
     },
     {
-      "city": "Mamfe",
-      "date": "2026-12-08",
-      "pm25": 42.70000076293945,
+      "city": "Buea",
+      "date": "2026-12-06",
+      "pm25": 43.70000076293945,
       "level": "Tres Mauvais",
       "region": "Sud-Ouest",
-      "latitude": 5.7667,
-      "longitude": 9.3167,
-      "message": "Evitez les activites physiques en exterieur. Masque recommande."
-    },
-    {
-      "city": "Nkongsamba",
-      "date": "2026-12-04",
-      "pm25": 42.400001525878906,
-      "level": "Tres Mauvais",
-      "region": "Littoral",
-      "latitude": 4.95,
-      "longitude": 9.9333,
+      "latitude": 4.1667,
+      "longitude": 9.2333,
       "message": "Evitez les activites physiques en exterieur. Masque recommande."
     },
     {
       "city": "Mbouda",
-      "date": "2026-12-04",
-      "pm25": 42.099998474121094,
+      "date": "2026-12-11",
+      "pm25": 43.5,
       "level": "Tres Mauvais",
       "region": "Ouest",
       "latitude": 5.6167,
@@ -1596,8 +1576,38 @@
       "message": "Evitez les activites physiques en exterieur. Masque recommande."
     },
     {
+      "city": "Nkongsamba",
+      "date": "2026-12-11",
+      "pm25": 43.5,
+      "level": "Tres Mauvais",
+      "region": "Littoral",
+      "latitude": 4.95,
+      "longitude": 9.9333,
+      "message": "Evitez les activites physiques en exterieur. Masque recommande."
+    },
+    {
       "city": "Loum",
       "date": "2026-12-10",
+      "pm25": 42.79999923706055,
+      "level": "Tres Mauvais",
+      "region": "Littoral",
+      "latitude": 4.7167,
+      "longitude": 9.7333,
+      "message": "Evitez les activites physiques en exterieur. Masque recommande."
+    },
+    {
+      "city": "Dschang",
+      "date": "2026-12-11",
+      "pm25": 42.29999923706055,
+      "level": "Tres Mauvais",
+      "region": "Ouest",
+      "latitude": 5.45,
+      "longitude": 10.05,
+      "message": "Evitez les activites physiques en exterieur. Masque recommande."
+    },
+    {
+      "city": "Loum",
+      "date": "2026-12-09",
       "pm25": 41.900001525878906,
       "level": "Tres Mauvais",
       "region": "Littoral",
@@ -1606,29 +1616,9 @@
       "message": "Evitez les activites physiques en exterieur. Masque recommande."
     },
     {
-      "city": "Mamfe",
-      "date": "2026-12-05",
-      "pm25": 41.70000076293945,
-      "level": "Tres Mauvais",
-      "region": "Sud-Ouest",
-      "latitude": 5.7667,
-      "longitude": 9.3167,
-      "message": "Evitez les activites physiques en exterieur. Masque recommande."
-    },
-    {
-      "city": "Touboro",
-      "date": "2026-12-05",
-      "pm25": 41.5,
-      "level": "Tres Mauvais",
-      "region": "Nord",
-      "latitude": 7.7667,
-      "longitude": 15.3667,
-      "message": "Evitez les activites physiques en exterieur. Masque recommande."
-    },
-    {
       "city": "Loum",
-      "date": "2026-12-09",
-      "pm25": 41.0,
+      "date": "2026-12-07",
+      "pm25": 41.79999923706055,
       "level": "Tres Mauvais",
       "region": "Littoral",
       "latitude": 4.7167,
@@ -1636,9 +1626,49 @@
       "message": "Evitez les activites physiques en exterieur. Masque recommande."
     },
     {
+      "city": "Mamfe",
+      "date": "2026-12-08",
+      "pm25": 41.400001525878906,
+      "level": "Tres Mauvais",
+      "region": "Sud-Ouest",
+      "latitude": 5.7667,
+      "longitude": 9.3167,
+      "message": "Evitez les activites physiques en exterieur. Masque recommande."
+    },
+    {
+      "city": "Loum",
+      "date": "2026-12-06",
+      "pm25": 41.20000076293945,
+      "level": "Tres Mauvais",
+      "region": "Littoral",
+      "latitude": 4.7167,
+      "longitude": 9.7333,
+      "message": "Evitez les activites physiques en exterieur. Masque recommande."
+    },
+    {
+      "city": "Mamfe",
+      "date": "2026-12-06",
+      "pm25": 41.099998474121094,
+      "level": "Tres Mauvais",
+      "region": "Sud-Ouest",
+      "latitude": 5.7667,
+      "longitude": 9.3167,
+      "message": "Evitez les activites physiques en exterieur. Masque recommande."
+    },
+    {
+      "city": "Nkongsamba",
+      "date": "2026-12-06",
+      "pm25": 41.0,
+      "level": "Tres Mauvais",
+      "region": "Littoral",
+      "latitude": 4.95,
+      "longitude": 9.9333,
+      "message": "Evitez les activites physiques en exterieur. Masque recommande."
+    },
+    {
       "city": "Bafia",
-      "date": "2026-12-07",
-      "pm25": 40.900001525878906,
+      "date": "2026-12-11",
+      "pm25": 40.70000076293945,
       "level": "Tres Mauvais",
       "region": "Centre",
       "latitude": 4.75,
@@ -1646,19 +1676,49 @@
       "message": "Evitez les activites physiques en exterieur. Masque recommande."
     },
     {
-      "city": "Yokadouma",
-      "date": "2026-12-08",
-      "pm25": 40.79999923706055,
+      "city": "Limbe",
+      "date": "2026-12-07",
+      "pm25": 40.70000076293945,
       "level": "Tres Mauvais",
-      "region": "Est",
-      "latitude": 3.5139,
-      "longitude": 15.0539,
+      "region": "Sud-Ouest",
+      "latitude": 4.0167,
+      "longitude": 9.21,
+      "message": "Evitez les activites physiques en exterieur. Masque recommande."
+    },
+    {
+      "city": "Mamfe",
+      "date": "2026-12-09",
+      "pm25": 40.5,
+      "level": "Tres Mauvais",
+      "region": "Sud-Ouest",
+      "latitude": 5.7667,
+      "longitude": 9.3167,
+      "message": "Evitez les activites physiques en exterieur. Masque recommande."
+    },
+    {
+      "city": "Bafia",
+      "date": "2026-12-07",
+      "pm25": 40.400001525878906,
+      "level": "Tres Mauvais",
+      "region": "Centre",
+      "latitude": 4.75,
+      "longitude": 11.23,
+      "message": "Evitez les activites physiques en exterieur. Masque recommande."
+    },
+    {
+      "city": "Ebolowa",
+      "date": "2026-12-08",
+      "pm25": 40.29999923706055,
+      "level": "Tres Mauvais",
+      "region": "Sud",
+      "latitude": 2.9,
+      "longitude": 11.15,
       "message": "Evitez les activites physiques en exterieur. Masque recommande."
     },
     {
       "city": "Loum",
-      "date": "2026-12-06",
-      "pm25": 40.70000076293945,
+      "date": "2026-12-11",
+      "pm25": 40.0,
       "level": "Tres Mauvais",
       "region": "Littoral",
       "latitude": 4.7167,
@@ -1667,8 +1727,8 @@
     },
     {
       "city": "Mamfe",
-      "date": "2026-12-10",
-      "pm25": 40.599998474121094,
+      "date": "2026-12-11",
+      "pm25": 40.0,
       "level": "Tres Mauvais",
       "region": "Sud-Ouest",
       "latitude": 5.7667,
@@ -1676,29 +1736,9 @@
       "message": "Evitez les activites physiques en exterieur. Masque recommande."
     },
     {
-      "city": "Buea",
-      "date": "2026-12-10",
-      "pm25": 40.400001525878906,
-      "level": "Tres Mauvais",
-      "region": "Sud-Ouest",
-      "latitude": 4.1667,
-      "longitude": 9.2333,
-      "message": "Evitez les activites physiques en exterieur. Masque recommande."
-    },
-    {
-      "city": "Loum",
-      "date": "2026-12-04",
-      "pm25": 39.70000076293945,
-      "level": "Tres Mauvais",
-      "region": "Littoral",
-      "latitude": 4.7167,
-      "longitude": 9.7333,
-      "message": "Evitez les activites physiques en exterieur. Masque recommande."
-    },
-    {
       "city": "Nkongsamba",
       "date": "2026-12-05",
-      "pm25": 39.599998474121094,
+      "pm25": 39.79999923706055,
       "level": "Tres Mauvais",
       "region": "Littoral",
       "latitude": 4.95,
@@ -1708,7 +1748,7 @@
     {
       "city": "Bafia",
       "date": "2026-12-09",
-      "pm25": 39.400001525878906,
+      "pm25": 39.70000076293945,
       "level": "Tres Mauvais",
       "region": "Centre",
       "latitude": 4.75,
@@ -1716,9 +1756,29 @@
       "message": "Evitez les activites physiques en exterieur. Masque recommande."
     },
     {
+      "city": "Sangmelima",
+      "date": "2026-12-08",
+      "pm25": 39.599998474121094,
+      "level": "Tres Mauvais",
+      "region": "Sud",
+      "latitude": 2.9333,
+      "longitude": 11.9833,
+      "message": "Evitez les activites physiques en exterieur. Masque recommande."
+    },
+    {
+      "city": "Tignere",
+      "date": "2026-12-09",
+      "pm25": 39.599998474121094,
+      "level": "Tres Mauvais",
+      "region": "Adamaoua",
+      "latitude": 7.37,
+      "longitude": 12.65,
+      "message": "Evitez les activites physiques en exterieur. Masque recommande."
+    },
+    {
       "city": "Limbe",
       "date": "2026-12-06",
-      "pm25": 39.29999923706055,
+      "pm25": 39.400001525878906,
       "level": "Tres Mauvais",
       "region": "Sud-Ouest",
       "latitude": 4.0167,
@@ -1726,9 +1786,49 @@
       "message": "Evitez les activites physiques en exterieur. Masque recommande."
     },
     {
-      "city": "Loum",
+      "city": "Bafoussam",
       "date": "2026-12-07",
-      "pm25": 39.20000076293945,
+      "pm25": 39.099998474121094,
+      "level": "Tres Mauvais",
+      "region": "Ouest",
+      "latitude": 5.4667,
+      "longitude": 10.4167,
+      "message": "Evitez les activites physiques en exterieur. Masque recommande."
+    },
+    {
+      "city": "Bafia",
+      "date": "2026-12-06",
+      "pm25": 38.400001525878906,
+      "level": "Tres Mauvais",
+      "region": "Centre",
+      "latitude": 4.75,
+      "longitude": 11.23,
+      "message": "Evitez les activites physiques en exterieur. Masque recommande."
+    },
+    {
+      "city": "Bafia",
+      "date": "2026-12-08",
+      "pm25": 37.5,
+      "level": "Tres Mauvais",
+      "region": "Centre",
+      "latitude": 4.75,
+      "longitude": 11.23,
+      "message": "Evitez les activites physiques en exterieur. Masque recommande."
+    },
+    {
+      "city": "Bertoua",
+      "date": "2026-12-05",
+      "pm25": 37.400001525878906,
+      "level": "Tres Mauvais",
+      "region": "Est",
+      "latitude": 4.5778,
+      "longitude": 13.6833,
+      "message": "Evitez les activites physiques en exterieur. Masque recommande."
+    },
+    {
+      "city": "Loum",
+      "date": "2026-12-05",
+      "pm25": 37.29999923706055,
       "level": "Tres Mauvais",
       "region": "Littoral",
       "latitude": 4.7167,
@@ -1736,39 +1836,9 @@
       "message": "Evitez les activites physiques en exterieur. Masque recommande."
     },
     {
-      "city": "Bafia",
-      "date": "2026-12-10",
-      "pm25": 39.0,
-      "level": "Tres Mauvais",
-      "region": "Centre",
-      "latitude": 4.75,
-      "longitude": 11.23,
-      "message": "Evitez les activites physiques en exterieur. Masque recommande."
-    },
-    {
-      "city": "Dschang",
-      "date": "2026-12-05",
-      "pm25": 38.599998474121094,
-      "level": "Tres Mauvais",
-      "region": "Ouest",
-      "latitude": 5.45,
-      "longitude": 10.05,
-      "message": "Evitez les activites physiques en exterieur. Masque recommande."
-    },
-    {
-      "city": "Buea",
-      "date": "2026-12-06",
-      "pm25": 38.400001525878906,
-      "level": "Tres Mauvais",
-      "region": "Sud-Ouest",
-      "latitude": 4.1667,
-      "longitude": 9.2333,
-      "message": "Evitez les activites physiques en exterieur. Masque recommande."
-    },
-    {
       "city": "Limbe",
-      "date": "2026-12-05",
-      "pm25": 38.400001525878906,
+      "date": "2026-12-08",
+      "pm25": 37.20000076293945,
       "level": "Tres Mauvais",
       "region": "Sud-Ouest",
       "latitude": 4.0167,
@@ -1776,9 +1846,39 @@
       "message": "Evitez les activites physiques en exterieur. Masque recommande."
     },
     {
+      "city": "Batouri",
+      "date": "2026-12-05",
+      "pm25": 37.099998474121094,
+      "level": "Tres Mauvais",
+      "region": "Est",
+      "latitude": 4.4333,
+      "longitude": 14.3667,
+      "message": "Evitez les activites physiques en exterieur. Masque recommande."
+    },
+    {
+      "city": "Bafoussam",
+      "date": "2026-12-06",
+      "pm25": 36.900001525878906,
+      "level": "Tres Mauvais",
+      "region": "Ouest",
+      "latitude": 5.4667,
+      "longitude": 10.4167,
+      "message": "Evitez les activites physiques en exterieur. Masque recommande."
+    },
+    {
+      "city": "Batouri",
+      "date": "2026-12-06",
+      "pm25": 36.79999923706055,
+      "level": "Tres Mauvais",
+      "region": "Est",
+      "latitude": 4.4333,
+      "longitude": 14.3667,
+      "message": "Evitez les activites physiques en exterieur. Masque recommande."
+    },
+    {
       "city": "Mamfe",
-      "date": "2026-12-04",
-      "pm25": 38.20000076293945,
+      "date": "2026-12-05",
+      "pm25": 36.79999923706055,
       "level": "Tres Mauvais",
       "region": "Sud-Ouest",
       "latitude": 5.7667,
@@ -1787,8 +1887,8 @@
     },
     {
       "city": "Yokadouma",
-      "date": "2026-12-06",
-      "pm25": 38.20000076293945,
+      "date": "2026-12-08",
+      "pm25": 36.400001525878906,
       "level": "Tres Mauvais",
       "region": "Est",
       "latitude": 3.5139,
@@ -1796,19 +1896,9 @@
       "message": "Evitez les activites physiques en exterieur. Masque recommande."
     },
     {
-      "city": "Limbe",
-      "date": "2026-12-08",
-      "pm25": 38.099998474121094,
-      "level": "Tres Mauvais",
-      "region": "Sud-Ouest",
-      "latitude": 4.0167,
-      "longitude": 9.21,
-      "message": "Evitez les activites physiques en exterieur. Masque recommande."
-    },
-    {
       "city": "Bafia",
-      "date": "2026-12-06",
-      "pm25": 38.0,
+      "date": "2026-12-10",
+      "pm25": 36.20000076293945,
       "level": "Tres Mauvais",
       "region": "Centre",
       "latitude": 4.75,
@@ -1816,178 +1906,98 @@
       "message": "Evitez les activites physiques en exterieur. Masque recommande."
     },
     {
-      "city": "Limbe",
-      "date": "2026-12-07",
-      "pm25": 37.900001525878906,
-      "level": "Tres Mauvais",
-      "region": "Sud-Ouest",
-      "latitude": 4.0167,
-      "longitude": 9.21,
-      "message": "Evitez les activites physiques en exterieur. Masque recommande."
-    },
-    {
-      "city": "Bafoussam",
-      "date": "2026-12-05",
-      "pm25": 37.400001525878906,
-      "level": "Tres Mauvais",
-      "region": "Ouest",
-      "latitude": 5.4667,
-      "longitude": 10.4167,
-      "message": "Evitez les activites physiques en exterieur. Masque recommande."
-    },
-    {
-      "city": "Bafia",
-      "date": "2026-12-08",
-      "pm25": 37.099998474121094,
-      "level": "Tres Mauvais",
-      "region": "Centre",
-      "latitude": 4.75,
-      "longitude": 11.23,
-      "message": "Evitez les activites physiques en exterieur. Masque recommande."
-    },
-    {
-      "city": "Mamfe",
-      "date": "2026-12-09",
-      "pm25": 37.0,
-      "level": "Tres Mauvais",
-      "region": "Sud-Ouest",
-      "latitude": 5.7667,
-      "longitude": 9.3167,
-      "message": "Evitez les activites physiques en exterieur. Masque recommande."
-    },
-    {
-      "city": "Limbe",
-      "date": "2026-12-04",
-      "pm25": 36.900001525878906,
-      "level": "Tres Mauvais",
-      "region": "Sud-Ouest",
-      "latitude": 4.0167,
-      "longitude": 9.21,
-      "message": "Evitez les activites physiques en exterieur. Masque recommande."
-    },
-    {
-      "city": "Dschang",
-      "date": "2026-12-06",
-      "pm25": 36.79999923706055,
-      "level": "Tres Mauvais",
-      "region": "Ouest",
-      "latitude": 5.45,
-      "longitude": 10.05,
-      "message": "Evitez les activites physiques en exterieur. Masque recommande."
-    },
-    {
-      "city": "Sangmelima",
-      "date": "2026-12-08",
-      "pm25": 36.5,
-      "level": "Tres Mauvais",
-      "region": "Sud",
-      "latitude": 2.9333,
-      "longitude": 11.9833,
-      "message": "Evitez les activites physiques en exterieur. Masque recommande."
-    },
-    {
-      "city": "Batouri",
-      "date": "2026-12-06",
-      "pm25": 36.400001525878906,
+      "city": "Abong-Mbang",
+      "date": "2026-12-11",
+      "pm25": 36.099998474121094,
       "level": "Tres Mauvais",
       "region": "Est",
-      "latitude": 4.4333,
-      "longitude": 14.3667,
+      "latitude": 3.9833,
+      "longitude": 13.1833,
       "message": "Evitez les activites physiques en exterieur. Masque recommande."
     },
     {
-      "city": "Bafia",
+      "city": "Abong-Mbang",
+      "date": "2026-12-08",
+      "pm25": 36.0,
+      "level": "Tres Mauvais",
+      "region": "Est",
+      "latitude": 3.9833,
+      "longitude": 13.1833,
+      "message": "Evitez les activites physiques en exterieur. Masque recommande."
+    },
+    {
+      "city": "Limbe",
       "date": "2026-12-05",
-      "pm25": 36.20000076293945,
+      "pm25": 35.599998474121094,
+      "level": "Tres Mauvais",
+      "region": "Sud-Ouest",
+      "latitude": 4.0167,
+      "longitude": 9.21,
+      "message": "Evitez les activites physiques en exterieur. Masque recommande."
+    },
+    {
+      "city": "Yokadouma",
+      "date": "2026-12-11",
+      "pm25": 35.20000076293945,
+      "level": "Tres Mauvais",
+      "region": "Est",
+      "latitude": 3.5139,
+      "longitude": 15.0539,
+      "message": "Evitez les activites physiques en exterieur. Masque recommande."
+    },
+    {
+      "city": "Akonolinga",
+      "date": "2026-12-06",
+      "pm25": 35.099998474121094,
       "level": "Tres Mauvais",
       "region": "Centre",
-      "latitude": 4.75,
-      "longitude": 11.23,
-      "message": "Evitez les activites physiques en exterieur. Masque recommande."
-    },
-    {
-      "city": "Bafoussam",
-      "date": "2026-12-04",
-      "pm25": 36.20000076293945,
-      "level": "Tres Mauvais",
-      "region": "Ouest",
-      "latitude": 5.4667,
-      "longitude": 10.4167,
+      "latitude": 3.7667,
+      "longitude": 12.25,
       "message": "Evitez les activites physiques en exterieur. Masque recommande."
     },
     {
       "city": "Limbe",
       "date": "2026-12-10",
-      "pm25": 36.20000076293945,
-      "level": "Tres Mauvais",
+      "pm25": 34.70000076293945,
+      "level": "Mauvais",
       "region": "Sud-Ouest",
       "latitude": 4.0167,
       "longitude": 9.21,
-      "message": "Evitez les activites physiques en exterieur. Masque recommande."
+      "message": "Limitez les activites exterieures pour enfants et personnes agees."
     },
     {
-      "city": "Bafoussam",
-      "date": "2026-12-10",
-      "pm25": 35.79999923706055,
-      "level": "Tres Mauvais",
-      "region": "Ouest",
-      "latitude": 5.4667,
-      "longitude": 10.4167,
-      "message": "Evitez les activites physiques en exterieur. Masque recommande."
-    },
-    {
-      "city": "Bertoua",
-      "date": "2026-12-06",
-      "pm25": 35.099998474121094,
-      "level": "Tres Mauvais",
+      "city": "Yokadouma",
+      "date": "2026-12-05",
+      "pm25": 34.599998474121094,
+      "level": "Mauvais",
       "region": "Est",
-      "latitude": 4.5778,
-      "longitude": 13.6833,
-      "message": "Evitez les activites physiques en exterieur. Masque recommande."
-    },
-    {
-      "city": "Dschang",
-      "date": "2026-12-04",
-      "pm25": 35.099998474121094,
-      "level": "Tres Mauvais",
-      "region": "Ouest",
-      "latitude": 5.45,
-      "longitude": 10.05,
-      "message": "Evitez les activites physiques en exterieur. Masque recommande."
-    },
-    {
-      "city": "Bafoussam",
-      "date": "2026-12-07",
-      "pm25": 34.900001525878906,
-      "level": "Mauvais",
-      "region": "Ouest",
-      "latitude": 5.4667,
-      "longitude": 10.4167,
+      "latitude": 3.5139,
+      "longitude": 15.0539,
       "message": "Limitez les activites exterieures pour enfants et personnes agees."
     },
     {
-      "city": "Bafoussam",
-      "date": "2026-12-06",
-      "pm25": 34.79999923706055,
-      "level": "Mauvais",
-      "region": "Ouest",
-      "latitude": 5.4667,
-      "longitude": 10.4167,
-      "message": "Limitez les activites exterieures pour enfants et personnes agees."
-    },
-    {
-      "city": "Limbe",
-      "date": "2026-12-09",
-      "pm25": 34.5,
+      "city": "Buea",
+      "date": "2026-12-05",
+      "pm25": 34.400001525878906,
       "level": "Mauvais",
       "region": "Sud-Ouest",
-      "latitude": 4.0167,
-      "longitude": 9.21,
+      "latitude": 4.1667,
+      "longitude": 9.2333,
+      "message": "Limitez les activites exterieures pour enfants et personnes agees."
+    },
+    {
+      "city": "Abong-Mbang",
+      "date": "2026-12-06",
+      "pm25": 34.20000076293945,
+      "level": "Mauvais",
+      "region": "Est",
+      "latitude": 3.9833,
+      "longitude": 13.1833,
       "message": "Limitez les activites exterieures pour enfants et personnes agees."
     },
     {
       "city": "Bertoua",
-      "date": "2026-12-07",
+      "date": "2026-12-06",
       "pm25": 34.099998474121094,
       "level": "Mauvais",
       "region": "Est",
@@ -1997,98 +2007,8 @@
     },
     {
       "city": "Abong-Mbang",
-      "date": "2026-12-04",
-      "pm25": 33.900001525878906,
-      "level": "Mauvais",
-      "region": "Est",
-      "latitude": 3.9833,
-      "longitude": 13.1833,
-      "message": "Limitez les activites exterieures pour enfants et personnes agees."
-    },
-    {
-      "city": "Abong-Mbang",
-      "date": "2026-12-08",
-      "pm25": 33.70000076293945,
-      "level": "Mauvais",
-      "region": "Est",
-      "latitude": 3.9833,
-      "longitude": 13.1833,
-      "message": "Limitez les activites exterieures pour enfants et personnes agees."
-    },
-    {
-      "city": "Yokadouma",
       "date": "2026-12-05",
-      "pm25": 33.29999923706055,
-      "level": "Mauvais",
-      "region": "Est",
-      "latitude": 3.5139,
-      "longitude": 15.0539,
-      "message": "Limitez les activites exterieures pour enfants et personnes agees."
-    },
-    {
-      "city": "Abong-Mbang",
-      "date": "2026-12-06",
-      "pm25": 33.20000076293945,
-      "level": "Mauvais",
-      "region": "Est",
-      "latitude": 3.9833,
-      "longitude": 13.1833,
-      "message": "Limitez les activites exterieures pour enfants et personnes agees."
-    },
-    {
-      "city": "Kumba",
-      "date": "2026-12-08",
-      "pm25": 33.099998474121094,
-      "level": "Mauvais",
-      "region": "Sud-Ouest",
-      "latitude": 4.6333,
-      "longitude": 9.45,
-      "message": "Limitez les activites exterieures pour enfants et personnes agees."
-    },
-    {
-      "city": "Akonolinga",
-      "date": "2026-12-10",
-      "pm25": 32.900001525878906,
-      "level": "Mauvais",
-      "region": "Centre",
-      "latitude": 3.7667,
-      "longitude": 12.25,
-      "message": "Limitez les activites exterieures pour enfants et personnes agees."
-    },
-    {
-      "city": "Bafoussam",
-      "date": "2026-12-09",
-      "pm25": 32.599998474121094,
-      "level": "Mauvais",
-      "region": "Ouest",
-      "latitude": 5.4667,
-      "longitude": 10.4167,
-      "message": "Limitez les activites exterieures pour enfants et personnes agees."
-    },
-    {
-      "city": "Abong-Mbang",
-      "date": "2026-12-10",
-      "pm25": 32.5,
-      "level": "Mauvais",
-      "region": "Est",
-      "latitude": 3.9833,
-      "longitude": 13.1833,
-      "message": "Limitez les activites exterieures pour enfants et personnes agees."
-    },
-    {
-      "city": "Edea",
-      "date": "2026-12-08",
-      "pm25": 32.400001525878906,
-      "level": "Mauvais",
-      "region": "Littoral",
-      "latitude": 3.8,
-      "longitude": 10.1333,
-      "message": "Limitez les activites exterieures pour enfants et personnes agees."
-    },
-    {
-      "city": "Abong-Mbang",
-      "date": "2026-12-07",
-      "pm25": 32.0,
+      "pm25": 33.599998474121094,
       "level": "Mauvais",
       "region": "Est",
       "latitude": 3.9833,
@@ -2097,8 +2017,8 @@
     },
     {
       "city": "Batouri",
-      "date": "2026-12-05",
-      "pm25": 31.799999237060547,
+      "date": "2026-12-11",
+      "pm25": 33.599998474121094,
       "level": "Mauvais",
       "region": "Est",
       "latitude": 4.4333,
@@ -2106,79 +2026,9 @@
       "message": "Limitez les activites exterieures pour enfants et personnes agees."
     },
     {
-      "city": "Kumba",
-      "date": "2026-12-05",
-      "pm25": 31.799999237060547,
-      "level": "Mauvais",
-      "region": "Sud-Ouest",
-      "latitude": 4.6333,
-      "longitude": 9.45,
-      "message": "Limitez les activites exterieures pour enfants et personnes agees."
-    },
-    {
-      "city": "Edea",
-      "date": "2026-12-09",
-      "pm25": 31.399999618530273,
-      "level": "Mauvais",
-      "region": "Littoral",
-      "latitude": 3.8,
-      "longitude": 10.1333,
-      "message": "Limitez les activites exterieures pour enfants et personnes agees."
-    },
-    {
-      "city": "Yaounde",
-      "date": "2026-12-09",
-      "pm25": 30.899999618530273,
-      "level": "Mauvais",
-      "region": "Centre",
-      "latitude": 3.8667,
-      "longitude": 11.5167,
-      "message": "Limitez les activites exterieures pour enfants et personnes agees."
-    },
-    {
-      "city": "Kumba",
-      "date": "2026-12-06",
-      "pm25": 30.5,
-      "level": "Mauvais",
-      "region": "Sud-Ouest",
-      "latitude": 4.6333,
-      "longitude": 9.45,
-      "message": "Limitez les activites exterieures pour enfants et personnes agees."
-    },
-    {
-      "city": "Buea",
-      "date": "2026-12-05",
-      "pm25": 30.399999618530273,
-      "level": "Mauvais",
-      "region": "Sud-Ouest",
-      "latitude": 4.1667,
-      "longitude": 9.2333,
-      "message": "Limitez les activites exterieures pour enfants et personnes agees."
-    },
-    {
-      "city": "Yaounde",
-      "date": "2026-12-07",
-      "pm25": 30.399999618530273,
-      "level": "Mauvais",
-      "region": "Centre",
-      "latitude": 3.8667,
-      "longitude": 11.5167,
-      "message": "Limitez les activites exterieures pour enfants et personnes agees."
-    },
-    {
-      "city": "Yaounde",
-      "date": "2026-12-08",
-      "pm25": 30.100000381469727,
-      "level": "Mauvais",
-      "region": "Centre",
-      "latitude": 3.8667,
-      "longitude": 11.5167,
-      "message": "Limitez les activites exterieures pour enfants et personnes agees."
-    },
-    {
       "city": "Bafoussam",
       "date": "2026-12-08",
-      "pm25": 30.0,
+      "pm25": 33.29999923706055,
       "level": "Mauvais",
       "region": "Ouest",
       "latitude": 5.4667,
@@ -2188,7 +2038,7 @@
     {
       "city": "Edea",
       "date": "2026-12-07",
-      "pm25": 30.0,
+      "pm25": 33.20000076293945,
       "level": "Mauvais",
       "region": "Littoral",
       "latitude": 3.8,
@@ -2196,19 +2046,79 @@
       "message": "Limitez les activites exterieures pour enfants et personnes agees."
     },
     {
-      "city": "Akonolinga",
-      "date": "2026-12-06",
-      "pm25": 29.799999237060547,
+      "city": "Abong-Mbang",
+      "date": "2026-12-07",
+      "pm25": 32.79999923706055,
       "level": "Mauvais",
-      "region": "Centre",
-      "latitude": 3.7667,
-      "longitude": 12.25,
+      "region": "Est",
+      "latitude": 3.9833,
+      "longitude": 13.1833,
+      "message": "Limitez les activites exterieures pour enfants et personnes agees."
+    },
+    {
+      "city": "Yokadouma",
+      "date": "2026-12-06",
+      "pm25": 32.79999923706055,
+      "level": "Mauvais",
+      "region": "Est",
+      "latitude": 3.5139,
+      "longitude": 15.0539,
+      "message": "Limitez les activites exterieures pour enfants et personnes agees."
+    },
+    {
+      "city": "Limbe",
+      "date": "2026-12-09",
+      "pm25": 32.599998474121094,
+      "level": "Mauvais",
+      "region": "Sud-Ouest",
+      "latitude": 4.0167,
+      "longitude": 9.21,
+      "message": "Limitez les activites exterieures pour enfants et personnes agees."
+    },
+    {
+      "city": "Kumba",
+      "date": "2026-12-08",
+      "pm25": 32.5,
+      "level": "Mauvais",
+      "region": "Sud-Ouest",
+      "latitude": 4.6333,
+      "longitude": 9.45,
+      "message": "Limitez les activites exterieures pour enfants et personnes agees."
+    },
+    {
+      "city": "Bafoussam",
+      "date": "2026-12-05",
+      "pm25": 32.400001525878906,
+      "level": "Mauvais",
+      "region": "Ouest",
+      "latitude": 5.4667,
+      "longitude": 10.4167,
+      "message": "Limitez les activites exterieures pour enfants et personnes agees."
+    },
+    {
+      "city": "Bafoussam",
+      "date": "2026-12-11",
+      "pm25": 32.400001525878906,
+      "level": "Mauvais",
+      "region": "Ouest",
+      "latitude": 5.4667,
+      "longitude": 10.4167,
+      "message": "Limitez les activites exterieures pour enfants et personnes agees."
+    },
+    {
+      "city": "Bertoua",
+      "date": "2026-12-11",
+      "pm25": 32.400001525878906,
+      "level": "Mauvais",
+      "region": "Est",
+      "latitude": 4.5778,
+      "longitude": 13.6833,
       "message": "Limitez les activites exterieures pour enfants et personnes agees."
     },
     {
       "city": "Akonolinga",
       "date": "2026-12-07",
-      "pm25": 29.799999237060547,
+      "pm25": 32.29999923706055,
       "level": "Mauvais",
       "region": "Centre",
       "latitude": 3.7667,
@@ -2216,9 +2126,259 @@
       "message": "Limitez les activites exterieures pour enfants et personnes agees."
     },
     {
-      "city": "Bafia",
-      "date": "2026-12-04",
+      "city": "Edea",
+      "date": "2026-12-09",
+      "pm25": 32.20000076293945,
+      "level": "Mauvais",
+      "region": "Littoral",
+      "latitude": 3.8,
+      "longitude": 10.1333,
+      "message": "Limitez les activites exterieures pour enfants et personnes agees."
+    },
+    {
+      "city": "Kumba",
+      "date": "2026-12-05",
+      "pm25": 32.20000076293945,
+      "level": "Mauvais",
+      "region": "Sud-Ouest",
+      "latitude": 4.6333,
+      "longitude": 9.45,
+      "message": "Limitez les activites exterieures pour enfants et personnes agees."
+    },
+    {
+      "city": "Kribi",
+      "date": "2026-12-08",
+      "pm25": 32.0,
+      "level": "Mauvais",
+      "region": "Sud",
+      "latitude": 2.95,
+      "longitude": 9.91,
+      "message": "Limitez les activites exterieures pour enfants et personnes agees."
+    },
+    {
+      "city": "Bafoussam",
+      "date": "2026-12-09",
+      "pm25": 31.799999237060547,
+      "level": "Mauvais",
+      "region": "Ouest",
+      "latitude": 5.4667,
+      "longitude": 10.4167,
+      "message": "Limitez les activites exterieures pour enfants et personnes agees."
+    },
+    {
+      "city": "Dschang",
+      "date": "2026-12-05",
+      "pm25": 31.799999237060547,
+      "level": "Mauvais",
+      "region": "Ouest",
+      "latitude": 5.45,
+      "longitude": 10.05,
+      "message": "Limitez les activites exterieures pour enfants et personnes agees."
+    },
+    {
+      "city": "Kumba",
+      "date": "2026-12-07",
+      "pm25": 31.700000762939453,
+      "level": "Mauvais",
+      "region": "Sud-Ouest",
+      "latitude": 4.6333,
+      "longitude": 9.45,
+      "message": "Limitez les activites exterieures pour enfants et personnes agees."
+    },
+    {
+      "city": "Abong-Mbang",
+      "date": "2026-12-10",
+      "pm25": 31.299999237060547,
+      "level": "Mauvais",
+      "region": "Est",
+      "latitude": 3.9833,
+      "longitude": 13.1833,
+      "message": "Limitez les activites exterieures pour enfants et personnes agees."
+    },
+    {
+      "city": "Akonolinga",
+      "date": "2026-12-11",
+      "pm25": 31.299999237060547,
+      "level": "Mauvais",
+      "region": "Centre",
+      "latitude": 3.7667,
+      "longitude": 12.25,
+      "message": "Limitez les activites exterieures pour enfants et personnes agees."
+    },
+    {
+      "city": "Sangmelima",
+      "date": "2026-12-06",
+      "pm25": 31.299999237060547,
+      "level": "Mauvais",
+      "region": "Sud",
+      "latitude": 2.9333,
+      "longitude": 11.9833,
+      "message": "Limitez les activites exterieures pour enfants et personnes agees."
+    },
+    {
+      "city": "Edea",
+      "date": "2026-12-05",
+      "pm25": 31.200000762939453,
+      "level": "Mauvais",
+      "region": "Littoral",
+      "latitude": 3.8,
+      "longitude": 10.1333,
+      "message": "Limitez les activites exterieures pour enfants et personnes agees."
+    },
+    {
+      "city": "Yaounde",
+      "date": "2026-12-08",
+      "pm25": 30.899999618530273,
+      "level": "Mauvais",
+      "region": "Centre",
+      "latitude": 3.8667,
+      "longitude": 11.5167,
+      "message": "Limitez les activites exterieures pour enfants et personnes agees."
+    },
+    {
+      "city": "Yaounde",
+      "date": "2026-12-07",
+      "pm25": 30.700000762939453,
+      "level": "Mauvais",
+      "region": "Centre",
+      "latitude": 3.8667,
+      "longitude": 11.5167,
+      "message": "Limitez les activites exterieures pour enfants et personnes agees."
+    },
+    {
+      "city": "Edea",
+      "date": "2026-12-10",
+      "pm25": 30.399999618530273,
+      "level": "Mauvais",
+      "region": "Littoral",
+      "latitude": 3.8,
+      "longitude": 10.1333,
+      "message": "Limitez les activites exterieures pour enfants et personnes agees."
+    },
+    {
+      "city": "Yaounde",
+      "date": "2026-12-09",
+      "pm25": 30.100000381469727,
+      "level": "Mauvais",
+      "region": "Centre",
+      "latitude": 3.8667,
+      "longitude": 11.5167,
+      "message": "Limitez les activites exterieures pour enfants et personnes agees."
+    },
+    {
+      "city": "Yaounde",
+      "date": "2026-12-06",
+      "pm25": 30.0,
+      "level": "Mauvais",
+      "region": "Centre",
+      "latitude": 3.8667,
+      "longitude": 11.5167,
+      "message": "Limitez les activites exterieures pour enfants et personnes agees."
+    },
+    {
+      "city": "Limbe",
+      "date": "2026-12-11",
+      "pm25": 29.899999618530273,
+      "level": "Mauvais",
+      "region": "Sud-Ouest",
+      "latitude": 4.0167,
+      "longitude": 9.21,
+      "message": "Limitez les activites exterieures pour enfants et personnes agees."
+    },
+    {
+      "city": "Bafoussam",
+      "date": "2026-12-10",
       "pm25": 29.799999237060547,
+      "level": "Mauvais",
+      "region": "Ouest",
+      "latitude": 5.4667,
+      "longitude": 10.4167,
+      "message": "Limitez les activites exterieures pour enfants et personnes agees."
+    },
+    {
+      "city": "Akonolinga",
+      "date": "2026-12-10",
+      "pm25": 29.600000381469727,
+      "level": "Mauvais",
+      "region": "Centre",
+      "latitude": 3.7667,
+      "longitude": 12.25,
+      "message": "Limitez les activites exterieures pour enfants et personnes agees."
+    },
+    {
+      "city": "Kumba",
+      "date": "2026-12-10",
+      "pm25": 29.5,
+      "level": "Mauvais",
+      "region": "Sud-Ouest",
+      "latitude": 4.6333,
+      "longitude": 9.45,
+      "message": "Limitez les activites exterieures pour enfants et personnes agees."
+    },
+    {
+      "city": "Mbalmayo",
+      "date": "2026-12-06",
+      "pm25": 29.399999618530273,
+      "level": "Mauvais",
+      "region": "Centre",
+      "latitude": 3.5167,
+      "longitude": 11.5017,
+      "message": "Limitez les activites exterieures pour enfants et personnes agees."
+    },
+    {
+      "city": "Kumba",
+      "date": "2026-12-06",
+      "pm25": 29.299999237060547,
+      "level": "Mauvais",
+      "region": "Sud-Ouest",
+      "latitude": 4.6333,
+      "longitude": 9.45,
+      "message": "Limitez les activites exterieures pour enfants et personnes agees."
+    },
+    {
+      "city": "Douala",
+      "date": "2026-12-07",
+      "pm25": 28.899999618530273,
+      "level": "Mauvais",
+      "region": "Littoral",
+      "latitude": 4.0483,
+      "longitude": 9.7043,
+      "message": "Limitez les activites exterieures pour enfants et personnes agees."
+    },
+    {
+      "city": "Ambam",
+      "date": "2026-12-11",
+      "pm25": 28.799999237060547,
+      "level": "Mauvais",
+      "region": "Sud",
+      "latitude": 2.3833,
+      "longitude": 11.2833,
+      "message": "Limitez les activites exterieures pour enfants et personnes agees."
+    },
+    {
+      "city": "Edea",
+      "date": "2026-12-11",
+      "pm25": 28.399999618530273,
+      "level": "Mauvais",
+      "region": "Littoral",
+      "latitude": 3.8,
+      "longitude": 10.1333,
+      "message": "Limitez les activites exterieures pour enfants et personnes agees."
+    },
+    {
+      "city": "Kribi",
+      "date": "2026-12-07",
+      "pm25": 28.399999618530273,
+      "level": "Mauvais",
+      "region": "Sud",
+      "latitude": 2.95,
+      "longitude": 9.91,
+      "message": "Limitez les activites exterieures pour enfants et personnes agees."
+    },
+    {
+      "city": "Bafia",
+      "date": "2026-12-05",
+      "pm25": 28.299999237060547,
       "level": "Mauvais",
       "region": "Centre",
       "latitude": 4.75,
@@ -2226,19 +2386,59 @@
       "message": "Limitez les activites exterieures pour enfants et personnes agees."
     },
     {
-      "city": "Akonolinga",
-      "date": "2026-12-04",
-      "pm25": 29.299999237060547,
+      "city": "Mbalmayo",
+      "date": "2026-12-07",
+      "pm25": 28.200000762939453,
       "level": "Mauvais",
       "region": "Centre",
-      "latitude": 3.7667,
-      "longitude": 12.25,
+      "latitude": 3.5167,
+      "longitude": 11.5017,
+      "message": "Limitez les activites exterieures pour enfants et personnes agees."
+    },
+    {
+      "city": "Edea",
+      "date": "2026-12-08",
+      "pm25": 28.0,
+      "level": "Mauvais",
+      "region": "Littoral",
+      "latitude": 3.8,
+      "longitude": 10.1333,
+      "message": "Limitez les activites exterieures pour enfants et personnes agees."
+    },
+    {
+      "city": "Ebolowa",
+      "date": "2026-12-05",
+      "pm25": 27.5,
+      "level": "Mauvais",
+      "region": "Sud",
+      "latitude": 2.9,
+      "longitude": 11.15,
+      "message": "Limitez les activites exterieures pour enfants et personnes agees."
+    },
+    {
+      "city": "Ambam",
+      "date": "2026-12-08",
+      "pm25": 27.399999618530273,
+      "level": "Mauvais",
+      "region": "Sud",
+      "latitude": 2.3833,
+      "longitude": 11.2833,
       "message": "Limitez les activites exterieures pour enfants et personnes agees."
     },
     {
       "city": "Douala",
-      "date": "2026-12-08",
-      "pm25": 29.100000381469727,
+      "date": "2026-12-11",
+      "pm25": 27.399999618530273,
+      "level": "Mauvais",
+      "region": "Littoral",
+      "latitude": 4.0483,
+      "longitude": 9.7043,
+      "message": "Limitez les activites exterieures pour enfants et personnes agees."
+    },
+    {
+      "city": "Douala",
+      "date": "2026-12-06",
+      "pm25": 27.299999237060547,
       "level": "Mauvais",
       "region": "Littoral",
       "latitude": 4.0483,
@@ -2247,8 +2447,8 @@
     },
     {
       "city": "Kribi",
-      "date": "2026-12-08",
-      "pm25": 28.799999237060547,
+      "date": "2026-12-11",
+      "pm25": 27.299999237060547,
       "level": "Mauvais",
       "region": "Sud",
       "latitude": 2.95,
@@ -2256,89 +2456,19 @@
       "message": "Limitez les activites exterieures pour enfants et personnes agees."
     },
     {
-      "city": "Douala",
-      "date": "2026-12-06",
-      "pm25": 28.5,
-      "level": "Mauvais",
-      "region": "Littoral",
-      "latitude": 4.0483,
-      "longitude": 9.7043,
-      "message": "Limitez les activites exterieures pour enfants et personnes agees."
-    },
-    {
-      "city": "Kumba",
-      "date": "2026-12-07",
-      "pm25": 28.299999237060547,
-      "level": "Mauvais",
-      "region": "Sud-Ouest",
-      "latitude": 4.6333,
-      "longitude": 9.45,
-      "message": "Limitez les activites exterieures pour enfants et personnes agees."
-    },
-    {
-      "city": "Sangmelima",
-      "date": "2026-12-05",
-      "pm25": 28.100000381469727,
-      "level": "Mauvais",
-      "region": "Sud",
-      "latitude": 2.9333,
-      "longitude": 11.9833,
-      "message": "Limitez les activites exterieures pour enfants et personnes agees."
-    },
-    {
-      "city": "Akonolinga",
-      "date": "2026-12-05",
-      "pm25": 28.0,
+      "city": "Mbalmayo",
+      "date": "2026-12-08",
+      "pm25": 27.299999237060547,
       "level": "Mauvais",
       "region": "Centre",
-      "latitude": 3.7667,
-      "longitude": 12.25,
-      "message": "Limitez les activites exterieures pour enfants et personnes agees."
-    },
-    {
-      "city": "Abong-Mbang",
-      "date": "2026-12-05",
-      "pm25": 27.799999237060547,
-      "level": "Mauvais",
-      "region": "Est",
-      "latitude": 3.9833,
-      "longitude": 13.1833,
-      "message": "Limitez les activites exterieures pour enfants et personnes agees."
-    },
-    {
-      "city": "Douala",
-      "date": "2026-12-07",
-      "pm25": 27.799999237060547,
-      "level": "Mauvais",
-      "region": "Littoral",
-      "latitude": 4.0483,
-      "longitude": 9.7043,
-      "message": "Limitez les activites exterieures pour enfants et personnes agees."
-    },
-    {
-      "city": "Bertoua",
-      "date": "2026-12-05",
-      "pm25": 27.5,
-      "level": "Mauvais",
-      "region": "Est",
-      "latitude": 4.5778,
-      "longitude": 13.6833,
-      "message": "Limitez les activites exterieures pour enfants et personnes agees."
-    },
-    {
-      "city": "Edea",
-      "date": "2026-12-10",
-      "pm25": 27.399999618530273,
-      "level": "Mauvais",
-      "region": "Littoral",
-      "latitude": 3.8,
-      "longitude": 10.1333,
+      "latitude": 3.5167,
+      "longitude": 11.5017,
       "message": "Limitez les activites exterieures pour enfants et personnes agees."
     },
     {
       "city": "Sangmelima",
       "date": "2026-12-09",
-      "pm25": 27.399999618530273,
+      "pm25": 27.100000381469727,
       "level": "Mauvais",
       "region": "Sud",
       "latitude": 2.9333,
@@ -2346,43 +2476,23 @@
       "message": "Limitez les activites exterieures pour enfants et personnes agees."
     },
     {
-      "city": "Sangmelima",
-      "date": "2026-12-07",
-      "pm25": 27.200000762939453,
-      "level": "Mauvais",
-      "region": "Sud",
-      "latitude": 2.9333,
-      "longitude": 11.9833,
-      "message": "Limitez les activites exterieures pour enfants et personnes agees."
-    },
-    {
-      "city": "Sangmelima",
-      "date": "2026-12-10",
-      "pm25": 27.200000762939453,
-      "level": "Mauvais",
-      "region": "Sud",
-      "latitude": 2.9333,
-      "longitude": 11.9833,
-      "message": "Limitez les activites exterieures pour enfants et personnes agees."
-    },
-    {
-      "city": "Yaounde",
-      "date": "2026-12-06",
-      "pm25": 27.0,
-      "level": "Mauvais",
-      "region": "Centre",
-      "latitude": 3.8667,
-      "longitude": 11.5167,
-      "message": "Limitez les activites exterieures pour enfants et personnes agees."
-    },
-    {
-      "city": "Yaounde",
-      "date": "2026-12-05",
+      "city": "Douala",
+      "date": "2026-12-08",
       "pm25": 26.899999618530273,
       "level": "Mauvais",
-      "region": "Centre",
-      "latitude": 3.8667,
-      "longitude": 11.5167,
+      "region": "Littoral",
+      "latitude": 4.0483,
+      "longitude": 9.7043,
+      "message": "Limitez les activites exterieures pour enfants et personnes agees."
+    },
+    {
+      "city": "Ebolowa",
+      "date": "2026-12-06",
+      "pm25": 26.899999618530273,
+      "level": "Mauvais",
+      "region": "Sud",
+      "latitude": 2.9,
+      "longitude": 11.15,
       "message": "Limitez les activites exterieures pour enfants et personnes agees."
     },
     {
@@ -2396,29 +2506,19 @@
       "message": "Limitez les activites exterieures pour enfants et personnes agees."
     },
     {
-      "city": "Mbalmayo",
-      "date": "2026-12-05",
-      "pm25": 26.600000381469727,
+      "city": "Douala",
+      "date": "2026-12-09",
+      "pm25": 26.700000762939453,
       "level": "Mauvais",
-      "region": "Centre",
-      "latitude": 3.5167,
-      "longitude": 11.5017,
-      "message": "Limitez les activites exterieures pour enfants et personnes agees."
-    },
-    {
-      "city": "Kribi",
-      "date": "2026-12-05",
-      "pm25": 26.5,
-      "level": "Mauvais",
-      "region": "Sud",
-      "latitude": 2.95,
-      "longitude": 9.91,
+      "region": "Littoral",
+      "latitude": 4.0483,
+      "longitude": 9.7043,
       "message": "Limitez les activites exterieures pour enfants et personnes agees."
     },
     {
       "city": "Kumba",
-      "date": "2026-12-10",
-      "pm25": 26.5,
+      "date": "2026-12-11",
+      "pm25": 26.600000381469727,
       "level": "Mauvais",
       "region": "Sud-Ouest",
       "latitude": 4.6333,
@@ -2426,19 +2526,19 @@
       "message": "Limitez les activites exterieures pour enfants et personnes agees."
     },
     {
-      "city": "Yaounde",
-      "date": "2026-12-10",
+      "city": "Edea",
+      "date": "2026-12-06",
       "pm25": 26.399999618530273,
       "level": "Mauvais",
-      "region": "Centre",
-      "latitude": 3.8667,
-      "longitude": 11.5167,
+      "region": "Littoral",
+      "latitude": 3.8,
+      "longitude": 10.1333,
       "message": "Limitez les activites exterieures pour enfants et personnes agees."
     },
     {
       "city": "Mbalmayo",
-      "date": "2026-12-08",
-      "pm25": 26.100000381469727,
+      "date": "2026-12-09",
+      "pm25": 25.799999237060547,
       "level": "Mauvais",
       "region": "Centre",
       "latitude": 3.5167,
@@ -2446,69 +2546,29 @@
       "message": "Limitez les activites exterieures pour enfants et personnes agees."
     },
     {
-      "city": "Edea",
+      "city": "Ambam",
       "date": "2026-12-05",
       "pm25": 25.600000381469727,
       "level": "Mauvais",
-      "region": "Littoral",
-      "latitude": 3.8,
-      "longitude": 10.1333,
+      "region": "Sud",
+      "latitude": 2.3833,
+      "longitude": 11.2833,
       "message": "Limitez les activites exterieures pour enfants et personnes agees."
     },
     {
-      "city": "Mbalmayo",
-      "date": "2026-12-07",
-      "pm25": 25.5,
-      "level": "Mauvais",
-      "region": "Centre",
-      "latitude": 3.5167,
-      "longitude": 11.5017,
-      "message": "Limitez les activites exterieures pour enfants et personnes agees."
-    },
-    {
-      "city": "Douala",
-      "date": "2026-12-04",
+      "city": "Kribi",
+      "date": "2026-12-05",
       "pm25": 25.299999237060547,
       "level": "Mauvais",
-      "region": "Littoral",
-      "latitude": 4.0483,
-      "longitude": 9.7043,
-      "message": "Limitez les activites exterieures pour enfants et personnes agees."
-    },
-    {
-      "city": "Ebolowa",
-      "date": "2026-12-08",
-      "pm25": 25.100000381469727,
-      "level": "Mauvais",
       "region": "Sud",
-      "latitude": 2.9,
-      "longitude": 11.15,
-      "message": "Limitez les activites exterieures pour enfants et personnes agees."
-    },
-    {
-      "city": "Douala",
-      "date": "2026-12-10",
-      "pm25": 24.899999618530273,
-      "level": "Mauvais",
-      "region": "Littoral",
-      "latitude": 4.0483,
-      "longitude": 9.7043,
-      "message": "Limitez les activites exterieures pour enfants et personnes agees."
-    },
-    {
-      "city": "Ebolowa",
-      "date": "2026-12-09",
-      "pm25": 24.899999618530273,
-      "level": "Mauvais",
-      "region": "Sud",
-      "latitude": 2.9,
-      "longitude": 11.15,
+      "latitude": 2.95,
+      "longitude": 9.91,
       "message": "Limitez les activites exterieures pour enfants et personnes agees."
     },
     {
       "city": "Yaounde",
-      "date": "2026-12-04",
-      "pm25": 24.899999618530273,
+      "date": "2026-12-10",
+      "pm25": 24.799999237060547,
       "level": "Mauvais",
       "region": "Centre",
       "latitude": 3.8667,
@@ -2516,59 +2576,9 @@
       "message": "Limitez les activites exterieures pour enfants et personnes agees."
     },
     {
-      "city": "Kumba",
-      "date": "2026-12-04",
-      "pm25": 24.799999237060547,
-      "level": "Mauvais",
-      "region": "Sud-Ouest",
-      "latitude": 4.6333,
-      "longitude": 9.45,
-      "message": "Limitez les activites exterieures pour enfants et personnes agees."
-    },
-    {
-      "city": "Ebolowa",
-      "date": "2026-12-07",
-      "pm25": 24.700000762939453,
-      "level": "Mauvais",
-      "region": "Sud",
-      "latitude": 2.9,
-      "longitude": 11.15,
-      "message": "Limitez les activites exterieures pour enfants et personnes agees."
-    },
-    {
-      "city": "Edea",
-      "date": "2026-12-06",
-      "pm25": 24.399999618530273,
-      "level": "Mauvais",
-      "region": "Littoral",
-      "latitude": 3.8,
-      "longitude": 10.1333,
-      "message": "Limitez les activites exterieures pour enfants et personnes agees."
-    },
-    {
-      "city": "Kribi",
-      "date": "2026-12-06",
-      "pm25": 24.200000762939453,
-      "level": "Mauvais",
-      "region": "Sud",
-      "latitude": 2.95,
-      "longitude": 9.91,
-      "message": "Limitez les activites exterieures pour enfants et personnes agees."
-    },
-    {
-      "city": "Mbalmayo",
-      "date": "2026-12-06",
-      "pm25": 24.100000381469727,
-      "level": "Mauvais",
-      "region": "Centre",
-      "latitude": 3.5167,
-      "longitude": 11.5017,
-      "message": "Limitez les activites exterieures pour enfants et personnes agees."
-    },
-    {
       "city": "Douala",
-      "date": "2026-12-09",
-      "pm25": 24.0,
+      "date": "2026-12-10",
+      "pm25": 24.299999237060547,
       "level": "Mauvais",
       "region": "Littoral",
       "latitude": 4.0483,
@@ -2577,48 +2587,18 @@
     },
     {
       "city": "Kribi",
-      "date": "2026-12-10",
-      "pm25": 24.0,
+      "date": "2026-12-09",
+      "pm25": 23.799999237060547,
       "level": "Mauvais",
       "region": "Sud",
       "latitude": 2.95,
       "longitude": 9.91,
-      "message": "Limitez les activites exterieures pour enfants et personnes agees."
-    },
-    {
-      "city": "Ambam",
-      "date": "2026-12-08",
-      "pm25": 23.899999618530273,
-      "level": "Mauvais",
-      "region": "Sud",
-      "latitude": 2.3833,
-      "longitude": 11.2833,
-      "message": "Limitez les activites exterieures pour enfants et personnes agees."
-    },
-    {
-      "city": "Ambam",
-      "date": "2026-12-07",
-      "pm25": 23.700000762939453,
-      "level": "Mauvais",
-      "region": "Sud",
-      "latitude": 2.3833,
-      "longitude": 11.2833,
-      "message": "Limitez les activites exterieures pour enfants et personnes agees."
-    },
-    {
-      "city": "Mbalmayo",
-      "date": "2026-12-09",
-      "pm25": 23.700000762939453,
-      "level": "Mauvais",
-      "region": "Centre",
-      "latitude": 3.5167,
-      "longitude": 11.5017,
       "message": "Limitez les activites exterieures pour enfants et personnes agees."
     },
     {
       "city": "Sangmelima",
-      "date": "2026-12-06",
-      "pm25": 23.5,
+      "date": "2026-12-11",
+      "pm25": 23.600000381469727,
       "level": "Mauvais",
       "region": "Sud",
       "latitude": 2.9333,
@@ -2626,18 +2606,28 @@
       "message": "Limitez les activites exterieures pour enfants et personnes agees."
     },
     {
-      "city": "Edea",
-      "date": "2026-12-04",
-      "pm25": 23.299999237060547,
+      "city": "Yaounde",
+      "date": "2026-12-11",
+      "pm25": 23.5,
       "level": "Mauvais",
-      "region": "Littoral",
-      "latitude": 3.8,
-      "longitude": 10.1333,
+      "region": "Centre",
+      "latitude": 3.8667,
+      "longitude": 11.5167,
+      "message": "Limitez les activites exterieures pour enfants et personnes agees."
+    },
+    {
+      "city": "Kribi",
+      "date": "2026-12-06",
+      "pm25": 23.399999618530273,
+      "level": "Mauvais",
+      "region": "Sud",
+      "latitude": 2.95,
+      "longitude": 9.91,
       "message": "Limitez les activites exterieures pour enfants et personnes agees."
     },
     {
       "city": "Ebolowa",
-      "date": "2026-12-10",
+      "date": "2026-12-07",
       "pm25": 23.100000381469727,
       "level": "Mauvais",
       "region": "Sud",
@@ -2646,9 +2636,79 @@
       "message": "Limitez les activites exterieures pour enfants et personnes agees."
     },
     {
-      "city": "Kribi",
-      "date": "2026-12-07",
+      "city": "Mbalmayo",
+      "date": "2026-12-05",
       "pm25": 23.0,
+      "level": "Mauvais",
+      "region": "Centre",
+      "latitude": 3.5167,
+      "longitude": 11.5017,
+      "message": "Limitez les activites exterieures pour enfants et personnes agees."
+    },
+    {
+      "city": "Yaounde",
+      "date": "2026-12-05",
+      "pm25": 23.0,
+      "level": "Mauvais",
+      "region": "Centre",
+      "latitude": 3.8667,
+      "longitude": 11.5167,
+      "message": "Limitez les activites exterieures pour enfants et personnes agees."
+    },
+    {
+      "city": "Mbalmayo",
+      "date": "2026-12-10",
+      "pm25": 22.799999237060547,
+      "level": "Mauvais",
+      "region": "Centre",
+      "latitude": 3.5167,
+      "longitude": 11.5017,
+      "message": "Limitez les activites exterieures pour enfants et personnes agees."
+    },
+    {
+      "city": "Ebolowa",
+      "date": "2026-12-11",
+      "pm25": 22.600000381469727,
+      "level": "Mauvais",
+      "region": "Sud",
+      "latitude": 2.9,
+      "longitude": 11.15,
+      "message": "Limitez les activites exterieures pour enfants et personnes agees."
+    },
+    {
+      "city": "Akonolinga",
+      "date": "2026-12-05",
+      "pm25": 22.399999618530273,
+      "level": "Mauvais",
+      "region": "Centre",
+      "latitude": 3.7667,
+      "longitude": 12.25,
+      "message": "Limitez les activites exterieures pour enfants et personnes agees."
+    },
+    {
+      "city": "Ambam",
+      "date": "2026-12-09",
+      "pm25": 21.899999618530273,
+      "level": "Mauvais",
+      "region": "Sud",
+      "latitude": 2.3833,
+      "longitude": 11.2833,
+      "message": "Limitez les activites exterieures pour enfants et personnes agees."
+    },
+    {
+      "city": "Ebolowa",
+      "date": "2026-12-09",
+      "pm25": 21.600000381469727,
+      "level": "Mauvais",
+      "region": "Sud",
+      "latitude": 2.9,
+      "longitude": 11.15,
+      "message": "Limitez les activites exterieures pour enfants et personnes agees."
+    },
+    {
+      "city": "Kribi",
+      "date": "2026-12-10",
+      "pm25": 21.200000762939453,
       "level": "Mauvais",
       "region": "Sud",
       "latitude": 2.95,
@@ -2657,8 +2717,58 @@
     },
     {
       "city": "Sangmelima",
-      "date": "2026-12-04",
-      "pm25": 23.0,
+      "date": "2026-12-10",
+      "pm25": 20.700000762939453,
+      "level": "Mauvais",
+      "region": "Sud",
+      "latitude": 2.9333,
+      "longitude": 11.9833,
+      "message": "Limitez les activites exterieures pour enfants et personnes agees."
+    },
+    {
+      "city": "Douala",
+      "date": "2026-12-05",
+      "pm25": 20.299999237060547,
+      "level": "Mauvais",
+      "region": "Littoral",
+      "latitude": 4.0483,
+      "longitude": 9.7043,
+      "message": "Limitez les activites exterieures pour enfants et personnes agees."
+    },
+    {
+      "city": "Mbalmayo",
+      "date": "2026-12-11",
+      "pm25": 19.5,
+      "level": "Mauvais",
+      "region": "Centre",
+      "latitude": 3.5167,
+      "longitude": 11.5017,
+      "message": "Limitez les activites exterieures pour enfants et personnes agees."
+    },
+    {
+      "city": "Ebolowa",
+      "date": "2026-12-10",
+      "pm25": 18.700000762939453,
+      "level": "Mauvais",
+      "region": "Sud",
+      "latitude": 2.9,
+      "longitude": 11.15,
+      "message": "Limitez les activites exterieures pour enfants et personnes agees."
+    },
+    {
+      "city": "Ambam",
+      "date": "2026-12-07",
+      "pm25": 17.600000381469727,
+      "level": "Mauvais",
+      "region": "Sud",
+      "latitude": 2.3833,
+      "longitude": 11.2833,
+      "message": "Limitez les activites exterieures pour enfants et personnes agees."
+    },
+    {
+      "city": "Sangmelima",
+      "date": "2026-12-05",
+      "pm25": 17.100000381469727,
       "level": "Mauvais",
       "region": "Sud",
       "latitude": 2.9333,
@@ -2667,48 +2777,8 @@
     },
     {
       "city": "Ambam",
-      "date": "2026-12-10",
-      "pm25": 22.899999618530273,
-      "level": "Mauvais",
-      "region": "Sud",
-      "latitude": 2.3833,
-      "longitude": 11.2833,
-      "message": "Limitez les activites exterieures pour enfants et personnes agees."
-    },
-    {
-      "city": "Douala",
-      "date": "2026-12-05",
-      "pm25": 22.700000762939453,
-      "level": "Mauvais",
-      "region": "Littoral",
-      "latitude": 4.0483,
-      "longitude": 9.7043,
-      "message": "Limitez les activites exterieures pour enfants et personnes agees."
-    },
-    {
-      "city": "Buea",
-      "date": "2026-12-04",
-      "pm25": 22.600000381469727,
-      "level": "Mauvais",
-      "region": "Sud-Ouest",
-      "latitude": 4.1667,
-      "longitude": 9.2333,
-      "message": "Limitez les activites exterieures pour enfants et personnes agees."
-    },
-    {
-      "city": "Ebolowa",
       "date": "2026-12-06",
-      "pm25": 22.399999618530273,
-      "level": "Mauvais",
-      "region": "Sud",
-      "latitude": 2.9,
-      "longitude": 11.15,
-      "message": "Limitez les activites exterieures pour enfants et personnes agees."
-    },
-    {
-      "city": "Ambam",
-      "date": "2026-12-05",
-      "pm25": 21.5,
+      "pm25": 17.0,
       "level": "Mauvais",
       "region": "Sud",
       "latitude": 2.3833,
@@ -2716,93 +2786,13 @@
       "message": "Limitez les activites exterieures pour enfants et personnes agees."
     },
     {
-      "city": "Kribi",
-      "date": "2026-12-04",
-      "pm25": 21.200000762939453,
+      "city": "Sangmelima",
+      "date": "2026-12-07",
+      "pm25": 16.100000381469727,
       "level": "Mauvais",
       "region": "Sud",
-      "latitude": 2.95,
-      "longitude": 9.91,
-      "message": "Limitez les activites exterieures pour enfants et personnes agees."
-    },
-    {
-      "city": "Mbalmayo",
-      "date": "2026-12-04",
-      "pm25": 21.200000762939453,
-      "level": "Mauvais",
-      "region": "Centre",
-      "latitude": 3.5167,
-      "longitude": 11.5017,
-      "message": "Limitez les activites exterieures pour enfants et personnes agees."
-    },
-    {
-      "city": "Kribi",
-      "date": "2026-12-09",
-      "pm25": 20.899999618530273,
-      "level": "Mauvais",
-      "region": "Sud",
-      "latitude": 2.95,
-      "longitude": 9.91,
-      "message": "Limitez les activites exterieures pour enfants et personnes agees."
-    },
-    {
-      "city": "Mbalmayo",
-      "date": "2026-12-10",
-      "pm25": 20.899999618530273,
-      "level": "Mauvais",
-      "region": "Centre",
-      "latitude": 3.5167,
-      "longitude": 11.5017,
-      "message": "Limitez les activites exterieures pour enfants et personnes agees."
-    },
-    {
-      "city": "Ebolowa",
-      "date": "2026-12-05",
-      "pm25": 20.5,
-      "level": "Mauvais",
-      "region": "Sud",
-      "latitude": 2.9,
-      "longitude": 11.15,
-      "message": "Limitez les activites exterieures pour enfants et personnes agees."
-    },
-    {
-      "city": "Ebolowa",
-      "date": "2026-12-04",
-      "pm25": 19.299999237060547,
-      "level": "Mauvais",
-      "region": "Sud",
-      "latitude": 2.9,
-      "longitude": 11.15,
-      "message": "Limitez les activites exterieures pour enfants et personnes agees."
-    },
-    {
-      "city": "Ambam",
-      "date": "2026-12-06",
-      "pm25": 18.899999618530273,
-      "level": "Mauvais",
-      "region": "Sud",
-      "latitude": 2.3833,
-      "longitude": 11.2833,
-      "message": "Limitez les activites exterieures pour enfants et personnes agees."
-    },
-    {
-      "city": "Ambam",
-      "date": "2026-12-09",
-      "pm25": 17.899999618530273,
-      "level": "Mauvais",
-      "region": "Sud",
-      "latitude": 2.3833,
-      "longitude": 11.2833,
-      "message": "Limitez les activites exterieures pour enfants et personnes agees."
-    },
-    {
-      "city": "Ambam",
-      "date": "2026-12-04",
-      "pm25": 17.5,
-      "level": "Mauvais",
-      "region": "Sud",
-      "latitude": 2.3833,
-      "longitude": 11.2833,
+      "latitude": 2.9333,
+      "longitude": 11.9833,
       "message": "Limitez les activites exterieures pour enfants et personnes agees."
     }
   ]
